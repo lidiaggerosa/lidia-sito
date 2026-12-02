@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · /soluzioni/processo-penale/</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.5 system-ui,Arial,sans-serif;background:#d9d9d9;color:#222}
+.bar{position:sticky;top:0;z-index:10;background:#222;color:#fff;padding:8px 16px;display:flex;gap:8px;align-items:center;font-size:13px}
+.bar button{background:#444;color:#fff;border:0;padding:6px 12px;cursor:pointer}
+.bar button.on{background:#fff;color:#222}
+.bar span{margin-left:auto;opacity:.7}
+#frame{margin:16px auto;background:#fff;width:1440px;max-width:100%;transition:width .2s}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-bottom:1px dashed #bbb;position:relative}
+.tag{position:absolute;top:8px;left:8px;font:11px monospace;background:#eee;color:#555;padding:2px 6px}
+h1{font-size:44px;line-height:1.1;margin-bottom:16px}
+h2{font-size:30px;line-height:1.2;margin-bottom:32px}
+h3{font-size:20px;margin-bottom:8px}
+p{color:#444}
+.btn{display:inline-block;padding:12px 24px;border:2px solid #222;font-weight:600;text-decoration:none;color:#222}
+.btn.p{background:#222;color:#fff}
+.ph{background:#e6e6e6;border:1px solid #aaa;display:flex;align-items:center;justify-content:center;text-align:center;color:#555;font:13px monospace;padding:12px;background-image:linear-gradient(to top right,transparent 49.5%,#bbb 50%,transparent 50.5%),linear-gradient(to bottom right,transparent 49.5%,#bbb 50%,transparent 50.5%)}
+.ph b{background:#e6e6e6;padding:2px 6px}
+.r169{aspect-ratio:16/9}.r43{aspect-ratio:4/3}
+.flag{display:inline-block;font:12px monospace;background:#ffe9a8;border:1px solid #c9a227;padding:1px 6px;margin-left:6px}
+header.top{display:flex;align-items:center;gap:24px;padding:16px 24px;border-bottom:1px solid #aaa}
+.logo{width:96px;height:28px}
+.menu{display:flex;gap:16px;margin-left:auto;font-size:14px;color:#777}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.three .ph{margin-bottom:16px}
+.video{max-width:880px;margin:0 auto}
+.video .ph{position:relative}
+.play{width:64px;height:64px;border:2px solid #555;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:s}
+.steps div{border-top:3px solid #222;padding-top:16px}
+.steps div:before{counter-increment:s;content:counter(s);display:block;font-weight:700;font-size:28px;margin-bottom:8px}
+ul.trust{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+ul.trust li{border:1px solid #aaa;padding:20px}
+details{border-bottom:1px solid #bbb;padding:16px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px}
+form label{display:block;font-size:13px;color:#555;margin-bottom:4px}
+form .f{border:1px solid #888;height:42px;background:#fafafa}
+form .full{grid-column:1/-1}
+footer{padding:32px 24px;background:#eee;font-size:13px;color:#777;text-align:center}
+.note{font:12px monospace;color:#777;margin-top:12px}
+@media(max-width:900px){
+ .hero,.three,.steps,ul.trust,form{grid-template-columns:1fr}
+ h1{font-size:32px}h2{font-size:24px}
+ section{padding:48px 0}.menu{display:none}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+ <button data-w="390">Mobile 390</button><button data-w="768">Tablet 768</button><button data-w="1440" class="on">Desktop 1440</button>
+ <span>Wireframe · /soluzioni/processo-penale/ · solo struttura</span>
+</div>
+
+<div id="frame">
+<header class="top">
+ <div class="ph logo"><b>logo</b></div>
+ <nav class="menu"><span>Prodotto</span><span>Prezzi</span><span>Sicurezza</span><span>Azienda</span></nav>
+ <a class="btn p" href="#modulo" style="padding:8px 16px;font-size:14px">Richiedi una prova gratuita</a>
+</header>
+
+<section id="hero"><span class="tag">1 · HERO</span>
+<div class="wrap hero">
+ <div>
+  <h1>Il fascicolo è enorme. Il termine no.</h1>
+  <p>Lidia legge, organizza e incrocia gli atti del procedimento penale, così il tempo che resta va all'appello.</p>
+  <div class="cta">
+   <a class="btn p" href="#modulo">Richiedi una prova gratuita</a>
+   <a class="btn" href="#video">Guarda Lidia al lavoro</a>
+  </div>
+ </div>
+ <div class="ph r169"><b>[IMG-01 · hero · 1600×900]</b><br>Schermata di Lidia con un fascicolo penale aperto: elenco degli atti e una risposta con la fonte citata</div>
+</div>
+</section>
+
+<section id="punti"><span class="tag">2 · TRE PUNTI</span>
+<div class="wrap three">
+ <div>
+  <div class="ph r43"><b>[IMG-02 · 800×600]</b><br>Ricerca dentro il fascicolo con il risultato collegato all'atto</div>
+  <h3>Tutto il fascicolo, interrogabile.</h3>
+  <p>Verbali, perizie, trascrizioni e sentenze diventano un archivio in cui chiedere e ritrovare, con il rimando al documento di origine.</p>
+ </div>
+ <div>
+  <div class="ph r43"><b>[IMG-03 · 800×600]</b><br>Motivazioni divise per capo, affiancate agli atti del dibattimento</div>
+  <h3>Dalle motivazioni ai motivi d'appello.</h3>
+  <p>Lidia scompone la sentenza per capo e per imputato e la confronta con le risultanze del dibattimento.</p>
+ </div>
+ <div>
+  <div class="ph r43"><b>[IMG-04 · 800×600]</b><br>Due pratiche collegate con le stesse posizioni evidenziate</div>
+  <h3>Procedimenti connessi, un solo quadro.</h3>
+  <p>Lidia collega atti e posizioni tra procedimenti collegati senza ricominciare ogni volta da capo.</p>
+ </div>
+</div>
+</section>
+
+<section id="video"><span class="tag">3 · VIDEO</span>
+<div class="wrap video">
+ <h2>Guarda Lidia al lavoro</h2>
+ <div class="ph r169"><b>[IMG-05 · poster · 1600×900]</b><div class="play" style="position:absolute">▶</div></div>
+ <p class="note">[VIDEO-01 · 16:9 · 2–3 min] Video demo su un fascicolo penale di esempio. Embed con poster.</p>
+</div>
+</section>
+
+<section id="come"><span class="tag">4 · COME FUNZIONA</span>
+<div class="wrap">
+ <h2>Come funziona</h2>
+ <div class="steps">
+  <div><p>Carichi gli atti del procedimento.</p></div>
+  <div><p>Lidia li organizza per pratica, soggetto e udienza.</p></div>
+  <div><p>Chiedi, verifichi la fonte, redigi. La decisione resta tua.</p></div>
+ </div>
+</div>
+</section>
+
+<section id="fiducia"><span class="tag">5 · FIDUCIA</span>
+<div class="wrap">
+ <h2>Fiducia</h2>
+ <ul class="trust">
+  <li>I dati restano in Europa e non vengono usati per addestrare modelli. <span class="flag">[DA CONFERMARE]</span></li>
+  <li>Accesso riservato allo studio e per pratica. <span class="flag">[DA CONFERMARE]</span></li>
+  <li>Ricerca legale su normativa e giurisprudenza aggiornate.</li>
+ </ul>
+ <p class="note">Titolo di sezione provvisorio: da decidere.</p>
+</div>
+</section>
+
+<section id="domande"><span class="tag">6 · DOMANDE</span>
+<div class="wrap" style="max-width:760px">
+ <h2>Domande</h2>
+ <details open><summary>Quanti documenti posso caricare?</summary><p><span class="flag">[RISPOSTA DA DEFINIRE]</span></p></details>
+ <details open><summary>Gli atti restano riservati?</summary><p><span class="flag">[RISPOSTA DA DEFINIRE]</span></p></details>
+ <details open><summary>Serve formazione?</summary><p>No, si parte in giornata.</p></details>
+ <details open><summary>Funziona anche su procedimenti già in corso?</summary><p>Sì.</p></details>
+ <p class="note">Titolo di sezione provvisorio: da decidere. Accordion chiuso di default nella versione finale.</p>
+</div>
+</section>
+
+<section id="modulo"><span class="tag">7 · MODULO</span>
+<div class="wrap">
+ <h2>Prova Lidia sul tuo prossimo appello.</h2>
+ <form onsubmit="return false">
+  <div><label>Nome</label><div class="f"></div></div>
+  <div><label>Studio</label><div class="f"></div></div>
+  <div><label>Email</label><div class="f"></div></div>
+  <div><label>Telefono</label><div class="f"></div></div>
+  <div class="full"><label>Area di pratica</label><div class="f"></div></div>
+  <div class="full"><a class="btn p" href="#">Richiedi una prova gratuita</a></div>
+ </form>
+ <p class="note">Blocco lidia/modulo → Delera. Evento generate_lead da verificare con Tag Assistant.</p>
+</div>
+</section>
+
+<footer>footer del sito · invariato</footer>
+</div>
+
+<script>
+const f=document.getElementById('frame');
+document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');f.style.width=b.dataset.w+'px';
+});
+</script>
+</body>
+</html>
