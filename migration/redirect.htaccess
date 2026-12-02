@@ -1,4 +1,4 @@
-# Redirect da lidiatech.ai (Joomla) al nuovo sito — generato da migration/mappa-301.csv con scripts/24-genera-redirect.ps1 il 2026-10-21
+# Redirect da lidiatech.ai (Joomla) al nuovo sito — generato da migration/mappa-301.csv con scripts/24-genera-redirect.ps1 il 2026-11-30
 # Va in testa a .htaccess, sopra il blocco WordPress. Non modificare a mano: cambiare la mappa e rigenerare.
 # Solo percorsi: il 301 di host da www a senza www sta in migration/host-www.htaccess.
 # Mai regole su /index.php: WordPress serve ogni pagina passando da lì.
@@ -108,4 +108,5 @@ RedirectMatch 410 ^/it/lidia\-template/diritto\-civile/tax/?$
 RedirectMatch 410 ^/it/lidia\-video\-tutorial/diritto\-penale/?$
 RedirectMatch 410 ^/images/brand/logotype_blue2x\-\-\-copia\.png/?$
 RedirectMatch 301 ^/chi\-siamo/?$ /azienda/
+RedirectMatch 301 ^/en/home/?$ /en/
 </IfModule>
