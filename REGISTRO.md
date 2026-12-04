@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 04/12/2026 16:48 | staging | Pubblicazione | `pagine/lp-anteprima-studi.html`, `theme/lidia/inc/forms.php`, `theme/lidia/inc/delera.php`, `theme/lidia/inc/enqueue.php`, `theme/lidia/assets/css/sezioni/anteprima.css`, `theme/lidia/assets/images/anteprima` | `~/backup-pagine/staging-20261204-164820` |
 | 27/11/2026 17:22 | staging | Aggiornamento WordPress, plugin e traduzioni (ok, verifica nel browser) | `docs/versioni-installate.md` | `~/backup-aggiornamenti/staging-20261127-172152` |
 | 27/11/2026 17:19 | produzione | Aggiornamento WordPress, plugin e traduzioni (ok, verifica nel browser) | `docs/versioni-installate.md` | `~/backup-aggiornamenti/produzione-20261127-171900` |
 | 27/11/2026 17:17 | produzione | Aggiornamento WordPress, plugin e traduzioni (ok, verifica nel browser) | `docs/versioni-installate.md` | `~/backup-aggiornamenti/produzione-20261127-171644` |

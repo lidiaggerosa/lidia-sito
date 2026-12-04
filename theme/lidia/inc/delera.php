@@ -84,6 +84,7 @@ function lidia_delera_payload( $dati ) {
 	}
 
 	$professioni = lidia_modulo_professioni();
+	$moduli      = lidia_modulo_moduli_anteprima();
 
 	return array(
 		'form_origine'       => lidia_modulo_form_origine( $dati['tipo'], $dati['intento'] ),
@@ -97,6 +98,9 @@ function lidia_delera_payload( $dati ) {
 		'azienda'            => $dati['azienda'],
 		'professione'        => isset( $professioni[ $dati['professione'] ] ) ? $professioni[ $dati['professione'] ] : $dati['professione'],
 		'professione_chiave' => $dati['professione'],
+		// 04/12/2026: solo dal modulo `anteprima` (/lp/anteprima-studi/); vuoto negli altri.
+		'modulo_interesse'   => isset( $dati['modulo_interesse'], $moduli[ $dati['modulo_interesse'] ] ) ? $moduli[ $dati['modulo_interesse'] ] : '',
+		'modulo_interesse_chiave' => isset( $dati['modulo_interesse'] ) ? $dati['modulo_interesse'] : '',
 		'consenso_privacy'   => array(
 			'dato'   => (bool) $dati['consenso_privacy'],
 			'quando' => $adesso,

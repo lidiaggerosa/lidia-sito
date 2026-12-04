@@ -1,0 +1,255 @@
+/*
+ * Anteprima nuova Lidia — /lp/anteprima-studi/ (04/12/2026).
+ * Landing chiusa per i clienti, l'unica del sito con fotografie (eccezione in docs/decisioni.md).
+ * Stesso disegno del sito: le foto entrano in griglie a due colonne, con il raggio dei riquadri.
+ * Caricato da enqueue.php quando il contenuto contiene `lidia-anteprima`.
+ */
+
+/* ---------- Griglia a due colonne: testo e foto ---------- */
+
+.lidia-ap-griglia {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	gap: 48px 72px;
+	align-items: center;
+}
+
+.lidia-ap-griglia > *,
+.lidia-ap-testo > * {
+	margin-block: 0 !important; /* niente blockGap nelle griglie: i pezzi partono alla stessa quota */
+}
+
+.lidia-ap-testo > * + * {
+	margin-top: 20px !important;
+}
+
+.lidia-ap-testo h2 {
+	max-width: 18ch;
+	text-wrap: balance;
+}
+
+/* ---------- Foto ---------- */
+
+.lidia-ap-foto {
+	margin: 0;
+	border-radius: var(--lidia-raggio-box);
+	overflow: hidden;
+	background-color: var(--lidia-fondo-alt);
+}
+
+.lidia-ap-foto img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.lidia-ap-foto-larga {
+	aspect-ratio: 3 / 2;
+}
+
+/* Segnaposto della foto dei Moduli: un riquadro neutro, senza testo. Da togliere se la foto non arriva. */
+.lidia-ap-segnaposto {
+	aspect-ratio: 4 / 5;
+	max-width: 440px;
+	background-color: var(--lidia-fondo-alt);
+	border: var(--lidia-filetto) solid var(--lidia-filetto-colore);
+}
+
+/* ---------- Hero: testo a sinistra, foto verticale a destra ---------- */
+
+.lidia-ap-hero {
+	text-align: left;
+	padding-block: var(--wp--preset--spacing--70) var(--wp--preset--spacing--80);
+}
+
+.lidia-ap-hero .lidia-ap-griglia {
+	grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+}
+
+.lidia-ap-hero h1 {
+	max-width: 16ch;
+	margin: 0 0 26px;
+}
+
+.lidia-ap-hero .lidia-hero-sommario {
+	max-width: 48ch;
+	margin: 0 0 38px;
+}
+
+.lidia-ap-hero .wp-block-buttons {
+	justify-content: flex-start;
+}
+
+.lidia-ap-foto-hero {
+	aspect-ratio: 4 / 5;
+	max-width: 440px;
+	justify-self: end;
+	width: 100%;
+	box-shadow: 0 24px 60px rgba(7, 10, 38, 0.45);
+}
+
+/* ---------- Elenchi ---------- */
+
+.lidia-ap-elenco {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.lidia-ap-elenco li {
+	padding-block: 14px;
+	border-top: var(--lidia-filetto) solid var(--lidia-filetto-colore);
+	font-size: var(--wp--preset--font-size--riscontro);
+	line-height: 1.55;
+	color: var(--lidia-secondario);
+}
+
+.lidia-ap-elenco li:last-child {
+	border-bottom: var(--lidia-filetto) solid var(--lidia-filetto-colore);
+}
+
+.lidia-ap-chiusa {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--voce);
+	color: var(--lidia-testo);
+}
+
+/* ---------- Le materie ---------- */
+
+.lidia-ap-materie {
+	text-align: center;
+}
+
+.lidia-ap-materie h2 {
+	margin: 0 auto 36px;
+	text-wrap: balance;
+}
+
+.lidia-ap-materie-elenco {
+	list-style: none;
+	margin: 0 auto;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+}
+
+.lidia-ap-materie-elenco li {
+	padding: 12px 22px;
+	border: var(--lidia-filetto) solid var(--lidia-filetto-colore);
+	border-radius: var(--lidia-raggio-pillola);
+	background-color: var(--lidia-superficie);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--voce);
+	color: var(--lidia-testo);
+}
+
+.lidia-ap-nota {
+	margin: 28px auto 0;
+	max-width: 52ch;
+	font-size: var(--wp--preset--font-size--riscontro);
+	color: var(--lidia-secondario);
+}
+
+/* ---------- Come funziona la prova: tre passi numerati ---------- */
+
+.lidia-ap-passi {
+	list-style: none;
+	counter-reset: passo;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 22px;
+}
+
+.lidia-ap-passi li {
+	counter-increment: passo;
+	display: grid;
+	grid-template-columns: 44px minmax(0, 1fr);
+	gap: 18px;
+	align-items: center;
+	font-size: var(--wp--preset--font-size--riscontro);
+	line-height: 1.5;
+	color: var(--lidia-testo);
+}
+
+.lidia-ap-passi li::before {
+	content: counter(passo, decimal-leading-zero);
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	border: var(--lidia-filetto) solid var(--lidia-filetto-colore);
+	background-color: var(--lidia-superficie);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--wp--preset--font-family--display);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+	color: var(--lidia-accento);
+}
+
+/* ---------- Le altre novità: una colonna di lettura ---------- */
+
+.lidia-ap-novita h2 {
+	max-width: 22ch;
+	margin: 0 0 32px;
+	text-wrap: balance;
+}
+
+.lidia-ap-elenco-largo {
+	max-width: 720px;
+}
+
+/* ---------- Modulo: la riga dei contatti sotto il riquadro ---------- */
+
+.lidia-ap-modulo > * {
+	margin-block: 0 !important;
+}
+
+.lidia-ap-contatti {
+	margin-top: 18px !important;
+	font-size: var(--wp--preset--font-size--riscontro);
+	color: var(--lidia-secondario);
+}
+
+.lidia-ap-contatti a {
+	color: var(--lidia-testo);
+}
+
+/* ---------- Mobile: prima il testo, poi la foto ---------- */
+
+@media (max-width: 860px) {
+	.lidia-ap-griglia,
+	.lidia-ap-hero .lidia-ap-griglia {
+		grid-template-columns: 1fr;
+		gap: 36px;
+	}
+
+	.lidia-ap-griglia > .lidia-ap-foto {
+		order: 2;
+	}
+
+	.lidia-ap-foto-hero {
+		justify-self: start;
+		aspect-ratio: 4 / 3;
+		max-width: none;
+	}
+
+	.lidia-ap-segnaposto {
+		aspect-ratio: 4 / 3;
+		max-width: none;
+	}
+}
+
+@media (max-width: 620px) {
+	.lidia-ap-hero {
+		padding-block: var(--wp--preset--spacing--60);
+	}
+
+	.lidia-ap-materie-elenco li {
+		padding: 10px 18px;
+	}
+}
