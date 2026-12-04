@@ -52,6 +52,7 @@ function lidia_sezioni() {
 		'lidia-mcp'        => 'assets/css/sezioni/mcp.css',
 		'lidia-ingresso'   => 'assets/css/sezioni/ingresso.css',
 		'lidia-webinar'    => 'assets/css/sezioni/webinar.css',
+		'lidia-anteprima'  => 'assets/css/sezioni/anteprima.css',
 		'wp:lidia/modulo'  => 'assets/css/sezioni/modulo.css',
 	);
 }

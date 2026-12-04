@@ -15,6 +15,10 @@
  * Tre tipi: `prova` (con intento prova o commerciale), `whitepaper`, `webinar` (18/11/2026: iscrizione
  * a un webinar Teams; il passaggio a Teams lo fa Delera chiamando inc/webinar.php).
  *
+ * 04/12/2026: terzo intento del tipo `prova`, `anteprima`, per la landing /lp/anteprima-studi/
+ * (clienti invitati a provare un Modulo 2027). Campi propri: Studio al posto di Studio o azienda,
+ * niente professione, «Modulo di interesse» facoltativo, solo il consenso privacy.
+ *
  * Specifica: docs/11-form-delera.md
  *
  * @package Lidia
@@ -95,6 +99,36 @@ function lidia_modulo_professioni() {
  */
 function lidia_modulo_tipo( $tipo ) {
 	return in_array( $tipo, array( 'whitepaper', 'webinar' ), true ) ? $tipo : 'prova';
+}
+
+/**
+ * L'intento, ripulito. Ce l'ha solo il tipo `prova`: per gli altri tipi resta `prova`.
+ *
+ * @param string $tipo    Tipo già ripulito.
+ * @param mixed  $intento Valore grezzo.
+ * @return string prova, commerciale o anteprima.
+ */
+function lidia_modulo_intento( $tipo, $intento ) {
+	if ( 'prova' !== $tipo ) {
+		return 'prova';
+	}
+
+	return in_array( $intento, array( 'commerciale', 'anteprima' ), true ) ? $intento : 'prova';
+}
+
+/**
+ * I Moduli 2027 tra cui scegliere nel modulo `anteprima` (04/12/2026). Elenco chiuso.
+ *
+ * @return array<string, string>
+ */
+function lidia_modulo_moduli_anteprima() {
+	return array(
+		'penale'           => __( 'Penale', 'lidia' ),
+		'civile'           => __( 'Civile', 'lidia' ),
+		'due-diligence'    => __( 'Due Diligence', 'lidia' ),
+		'recupero-credito' => __( 'Recupero del Credito', 'lidia' ),
+		'insieme'          => __( 'Lo scegliamo insieme', 'lidia' ),
+	);
 }
 
 /** Le chiavi di campagna che ribaltiamo dentro il payload (`campagna`). */
@@ -247,7 +281,7 @@ function lidia_modulo_campagna( $ultimo ) {
  * Da quale modulo arriva il lead, con il nome che usa Delera.
  *
  * @param string $tipo    prova, whitepaper o webinar.
- * @param string $intento prova o commerciale.
+ * @param string $intento prova, commerciale o anteprima.
  * @return string
  */
 function lidia_modulo_form_origine( $tipo, $intento ) {
@@ -257,6 +291,10 @@ function lidia_modulo_form_origine( $tipo, $intento ) {
 
 	if ( 'webinar' === $tipo ) {
 		return 'Webinar';
+	}
+
+	if ( 'anteprima' === $intento ) {
+		return 'Anteprima nuova Lidia';
 	}
 
 	return 'commerciale' === $intento ? 'Richiesta contatto' : 'Prova gratuita';
@@ -476,16 +514,19 @@ function lidia_modulo_raccogli( $grezzo ) {
 	$attribuzione = lidia_modulo_attribuzione( isset( $grezzo['contatto'] ) && is_scalar( $grezzo['contatto'] ) ? substr( (string) $grezzo['contatto'], 0, 2000 ) : '' );
 
 	$posizione = $prendi( 'posizione' );
+	$tipo      = lidia_modulo_tipo( $prendi( 'tipo' ) );
+	$modulo    = $prendi( 'modulo_interesse' );
 
 	return array(
-		'tipo'               => lidia_modulo_tipo( $prendi( 'tipo' ) ),
-		'intento'            => ( 'prova' === lidia_modulo_tipo( $prendi( 'tipo' ) ) && 'commerciale' === $prendi( 'intento' ) ) ? 'commerciale' : 'prova',
+		'tipo'               => $tipo,
+		'intento'            => lidia_modulo_intento( $tipo, $prendi( 'intento' ) ),
 		'nome'               => substr( $prendi( 'nome' ), 0, 80 ),
 		'cognome'            => substr( $prendi( 'cognome' ), 0, 80 ),
 		'email'              => substr( sanitize_email( $prendi( 'email' ) ), 0, 150 ),
 		'telefono'           => substr( $prendi( 'telefono' ), 0, 40 ),
 		'azienda'            => substr( $prendi( 'azienda' ), 0, 120 ),
 		'professione'        => $prendi( 'professione' ),
+		'modulo_interesse'   => array_key_exists( $modulo, lidia_modulo_moduli_anteprima() ) ? $modulo : '',
 		'consenso_privacy'   => ! empty( $grezzo['consenso_privacy'] ),
 		'consenso_marketing' => ! empty( $grezzo['consenso_marketing'] ),
 		'documento'          => absint( isset( $grezzo['documento'] ) ? $grezzo['documento'] : 0 ),
@@ -509,7 +550,12 @@ function lidia_modulo_valida( $dati ) {
 	$errori = array();
 	$manca  = __( 'Serve anche questo.', 'lidia' );
 
-	foreach ( array( 'nome', 'cognome', 'email', 'azienda', 'professione' ) as $campo ) {
+	// 04/12/2026: nel modulo `anteprima` la professione non c'è.
+	$obbligatori = 'anteprima' === $dati['intento']
+		? array( 'nome', 'cognome', 'email', 'azienda' )
+		: array( 'nome', 'cognome', 'email', 'azienda', 'professione' );
+
+	foreach ( $obbligatori as $campo ) {
 		if ( '' === $dati[ $campo ] ) {
 			$errori[ $campo ] = $manca;
 		}
@@ -597,9 +643,10 @@ function lidia_modulo_campo( $c ) {
  * @param string $istanza Istanza.
  * @param array  $dati    Valori.
  * @param array  $errori  Errori.
+ * @param string $intento Intento: con `anteprima` c'è solo il consenso privacy (04/12/2026).
  * @return string
  */
-function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori ) {
+function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori, $intento = 'prova' ) {
 	$privacy = 'lm-' . $istanza . '-privacy';
 	$mktg    = 'lm-' . $istanza . '-marketing';
 	$errore  = isset( $errori['consenso_privacy'] ) ? $errori['consenso_privacy'] : '';
@@ -629,6 +676,11 @@ function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori ) {
 	}
 
 	$html .= '</p>';
+
+	if ( 'anteprima' === $intento ) {
+		return $html . '</div>';
+	}
+
 	$html .= '<p class="lidia-consenso">';
 	$html .= '<input type="checkbox" id="' . esc_attr( $mktg ) . '" name="consenso_marketing" value="1"' . checked( $dati['consenso_marketing'], true, false ) . '>';
 	$html .= '<label for="' . esc_attr( $mktg ) . '">' . esc_html__( 'Voglio ricevere aggiornamenti su normativa e AI legale. Ci si cancella con un clic.', 'lidia' ) . '</label>';
@@ -645,11 +697,12 @@ function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori ) {
  * @param string $posizione hero, footer, inline o vuoto.
  * @param array  $dati      Valori da ripristinare.
  * @param array  $errori    Errori da mostrare.
- * @param string $intento   prova o commerciale (solo per il tipo prova).
+ * @param string $intento   prova, commerciale o anteprima (solo per il tipo prova).
  * @return string
  */
 function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $errori = array(), $intento = 'prova' ) {
-	$intento = ( 'prova' === $tipo && 'commerciale' === $intento ) ? 'commerciale' : 'prova';
+	$intento   = lidia_modulo_intento( $tipo, $intento );
+	$anteprima = 'anteprima' === $intento;
 
 	$dati = wp_parse_args(
 		$dati,
@@ -661,6 +714,7 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 			'telefono'           => '',
 			'azienda'            => '',
 			'professione'        => '',
+			'modulo_interesse'   => '',
 			'consenso_privacy'   => false,
 			'consenso_marketing' => false,
 		)
@@ -716,14 +770,28 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 			'obbligatorio' => true,
 			'autocomplete' => 'family-name',
 		),
-		array(
-			'nome'         => 'email',
-			'etichetta'    => __( 'Email di lavoro', 'lidia' ),
-			'tipo'         => 'email',
-			'obbligatorio' => true,
-			'autocomplete' => 'email',
-			'aiuto'        => ( 'prova' === $tipo && 'prova' === $intento ) ? __( 'Usiamo questo indirizzo per gli accessi alla prova.', 'lidia' ) : '',
-		),
+	);
+
+	$studio = array(
+		'nome'         => 'azienda',
+		'etichetta'    => $anteprima ? __( 'Studio', 'lidia' ) : __( 'Studio o azienda', 'lidia' ),
+		'tipo'         => 'text',
+		'obbligatorio' => true,
+		'autocomplete' => 'organization',
+	);
+
+	// 04/12/2026: nel modulo `anteprima` lo studio viene subito dopo il nome, come nel brief.
+	if ( $anteprima ) {
+		$campi[] = $studio;
+	}
+
+	$campi[] = array(
+		'nome'         => 'email',
+		'etichetta'    => $anteprima ? __( 'Email', 'lidia' ) : __( 'Email di lavoro', 'lidia' ),
+		'tipo'         => 'email',
+		'obbligatorio' => true,
+		'autocomplete' => 'email',
+		'aiuto'        => ( 'prova' === $tipo && 'prova' === $intento ) ? __( 'Usiamo questo indirizzo per gli accessi alla prova.', 'lidia' ) : '',
 	);
 
 	if ( 'prova' === $tipo ) {
@@ -737,21 +805,24 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		);
 	}
 
-	$campi[] = array(
-		'nome'         => 'azienda',
-		'etichetta'    => __( 'Studio o azienda', 'lidia' ),
-		'tipo'         => 'text',
-		'obbligatorio' => true,
-		'autocomplete' => 'organization',
-	);
-
-	$campi[] = array(
-		'nome'         => 'professione',
-		'etichetta'    => __( 'Professione', 'lidia' ),
-		'tipo'         => 'select',
-		'obbligatorio' => true,
-		'voci'         => lidia_modulo_professioni(),
-	);
+	if ( $anteprima ) {
+		$campi[] = array(
+			'nome'         => 'modulo_interesse',
+			'etichetta'    => __( 'Modulo di interesse', 'lidia' ),
+			'tipo'         => 'select',
+			'obbligatorio' => false,
+			'voci'         => lidia_modulo_moduli_anteprima(),
+		);
+	} else {
+		$campi[] = $studio;
+		$campi[] = array(
+			'nome'         => 'professione',
+			'etichetta'    => __( 'Professione', 'lidia' ),
+			'tipo'         => 'select',
+			'obbligatorio' => true,
+			'voci'         => lidia_modulo_professioni(),
+		);
+	}
 
 	$html .= '<div class="lidia-modulo-griglia">';
 
@@ -763,13 +834,16 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 	}
 
 	$html .= '</div>';
-	$html .= lidia_modulo_consensi( $tipo, $istanza, $dati, $errori );
+	$html .= lidia_modulo_consensi( $tipo, $istanza, $dati, $errori, $intento );
 
 	if ( 'whitepaper' === $tipo ) {
 		$prova       = __( 'Scarica il whitepaper', 'lidia' );
 		$commerciale = '';
 	} elseif ( 'webinar' === $tipo ) {
 		$prova       = __( 'Iscriviti al webinar', 'lidia' );
+		$commerciale = '';
+	} elseif ( $anteprima ) {
+		$prova       = __( 'Richiedi la prova', 'lidia' );
 		$commerciale = '';
 	} else {
 		$prova       = __( 'Richiedi la prova gratuita', 'lidia' );
@@ -838,6 +912,14 @@ function lidia_modulo_conferma( $esito ) {
 		$html .= '<p>' . ( $teams
 			? esc_html__( 'A breve riceverai da Microsoft Teams la mail con il link per partecipare.', 'lidia' )
 			: esc_html__( 'Ti mandiamo via email il link per partecipare.', 'lidia' ) ) . '</p>';
+
+		return $html . '</div>';
+	}
+
+	// 04/12/2026: landing /lp/anteprima-studi/, testo approvato da Gianluca.
+	if ( isset( $esito['intento'] ) && 'anteprima' === $esito['intento'] ) {
+		$html .= '<h3>' . esc_html__( 'Grazie.', 'lidia' ) . '</h3>';
+		$html .= '<p>' . esc_html__( 'Vi contattiamo a breve per attivare la prova.', 'lidia' ) . '</p>';
 
 		return $html . '</div>';
 	}
@@ -1142,7 +1224,7 @@ function lidia_modulo_render( $attributi ) {
 
 	$tipo      = lidia_modulo_tipo( isset( $attributi['tipo'] ) ? $attributi['tipo'] : 'prova' );
 	$posizione = isset( $attributi['posizione'] ) && array_key_exists( $attributi['posizione'], lidia_modulo_posizioni() ) ? $attributi['posizione'] : '';
-	$intento   = ( 'prova' === $tipo && isset( $attributi['intento'] ) && 'commerciale' === $attributi['intento'] ) ? 'commerciale' : 'prova';
+	$intento   = lidia_modulo_intento( $tipo, isset( $attributi['intento'] ) ? $attributi['intento'] : 'prova' );
 	$istanza   = $tipo . '-' . $contatore;
 	$stato     = lidia_modulo_stato();
 	$suo       = ( $stato && ! empty( $stato['istanza'] ) ) ? $stato['istanza'] : '';
