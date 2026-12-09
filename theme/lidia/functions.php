@@ -36,6 +36,7 @@ foreach (
 		'delera',        // consegna al webhook, riprove, coda, download firmato
 		'webinar',       // webinar Teams: date, iscrizione via Microsoft Graph, endpoint per Delera
 		'feedback',      // questionari /feedback/ e /feedback-prova/: blocco, noindex, invio a Notion
+		'anteprima',     // /lp/anteprima-studi/: «Richiamatemi» con il link personale → Delera (09/12/2026)
 	) as $lidia_inc
 ) {
 	$lidia_file = LIDIA_DIR . '/inc/' . $lidia_inc . '.php';

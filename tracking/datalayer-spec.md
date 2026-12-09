@@ -62,7 +62,7 @@ alla dimensione personalizzata in GA4).
 | Parametro | Valori |
 |---|---|
 | `tipo` | `prova` · `whitepaper` · `webinar` (18/11/2026) |
-| `intento` | `prova` · `commerciale` · `anteprima` (04/12/2026, solo `/lp/anteprima-studi/`) · vuoto su `tipo: whitepaper` · `prova` su `tipo: webinar` |
+| `intento` | `prova` · `commerciale` · `anteprima` (04/12/2026, solo `/lp/anteprima-studi/`) · `anteprima-clienti` (09/12/2026, solo `/lp/anteprima-clienti/`) · vuoto su `tipo: whitepaper` · `prova` su `tipo: webinar` |
 | `documento` | slug del whitepaper · slug del webinar · vuoto su `tipo: prova` |
 
 L'iscrizione al webinar è una conversione come le altre: GA4, Meta e LinkedIn la contano già (trigger
@@ -72,6 +72,11 @@ su ogni `lidia_lead`). Google Ads no: il tag «Lead prova» filtra `tipo = prova
 con `intento = anteprima`). Meta, LinkedIn e Google Ads la escludono con il trigger di eccezione
 `CE – lidia_lead – anteprima` (evento `lidia_lead`, `DL – intento` uguale a `anteprima`), aggiunto come
 eccezione a «Meta – Lead», «LinkedIn – Conversion Lead» e «Ads – Conversion – Lead prova».
+
+**`intento: anteprima-clienti`** (09/12/2026) è la waiting list della nuova Lidia, link nella DEM di auguri
+ai clienti. Stessa regola: solo GA4 (`generate_lead` con `intento = anteprima-clienti`, conversione distinta
+dalle altre landing). Il trigger di eccezione `CE – lidia_lead – anteprima` va portato da «uguale a
+`anteprima`» a «corrisponde all'espressione regolare `^anteprima`», così esclude anche questa.
 
 `lidia_lead` è **l'unico evento di conversione**. GA4, Meta, LinkedIn e Google Ads si agganciano
 tutti a lui e distinguono con `tipo` e `intento`. Nessun pixel di conversione separato per canale.
