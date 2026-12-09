@@ -1,79 +1,77 @@
 ---
-title: "La nuova Lidia, in anteprima per il vostro studio"
+title: "La nuova Lidia, in anteprima per il vostro studio."
 slug: lp/anteprima-studi
 tipo: landing
 robots: noindex, nofollow
-uso: link nella mail personale ai clienti più importanti (circa 30 studi). Pagina chiusa, nessuna campagna a pagamento
-modulo: lidia/modulo, intento «anteprima»
+uso: link personale nella mail di Emanuela Semino ai clienti (circa 30 studi): ?c=<id contatto Delera>
 online: 2026-12-16
-approvato: 2026-12-04 (testi definitivi di Gianluca)
+stato: struttura dalla tela, rivista il 09/12 alle 11:40 con Gianluca «Anteprima nuova Lidia — proposte grafiche» (09/12/2026). Testi e immagini provvisori, da rivedere con Gianluca
 ---
 
-# La nuova Lidia, in anteprima per il vostro studio
+# La nuova Lidia sta arrivando.
 
-Nel 2027 arrivano i Moduli: specialisti di materia che prendono in mano un intero fascicolo. Potete provarne uno prima di tutti.
+Etichetta: Anteprima riservata · 2027
+Vi presentiamo in anteprima le novità che arriveranno con la nuova Lidia: una piattaforma completamente agentica, che interpreta le richieste e porta a termine anche le attività complesse, fino al risultato, adeguandosi a come lavora il vostro studio. Con i nuovi Moduli verticali di materia. (proposta)
+CTA: Scopri le novità → #novita
 
-**CTA:** Richiedi la prova → `#prova`
+## Le novità di Lidia (la chat unica in primo piano con la barra che scrive richieste di esempio; le altre quattro in fila sotto, con icona)
 
-## Caricate il fascicolo. Al resto pensa Lidia.
+Richieste di esempio nella barra (provvisorie, da approvare): Analizza questo contratto di locazione · Trova la giurisprudenza recente sul licenziamento per giusta causa · Redigi una diffida ad adempiere
 
-Caricate il fascicolo completo, anche se molto ampio, e Lidia:
+Per puntare sempre di più sulla qualità, con la semplicità di sempre. (proposta)
 
-- legge e analizza tutti i documenti;
-- li organizza, così potete chiedere qualsiasi informazione sul fascicolo e trovarla subito;
-- rinomina i documenti quando il titolo non dice cosa contengono;
-- vi aiuta a redigere gli atti, partendo da tutto quello che c'è nel fascicolo;
-- prepara le buste per il deposito.
+- Una chat unica per tutte le richieste — Lidia interpreta la richiesta e verifica le fonti in ogni risposta.
+- Una ricerca legale sempre più completa e precisa — Per quando vi serve un vero e proprio parere.
+- Skill di Lidia — I lavori più frequenti, già impostati: analizzare, confrontare, redigere, cercare. Li chiedete e Lidia li svolge, passo dopo passo. (proposta, da approvare)
+- Le vostre skill — Decidete come Lidia ragiona e agisce, in base a come lavora il vostro studio: i vostri modelli e i playbook normativi, creati da voi o insieme ai nostri esperti.
+- Il connettore con le AI generaliste — Richiamate le capacità e le fonti di Lidia direttamente dentro Claude, ChatGPT o Copilot.
 
-E non finisce qui: il resto ve lo mostriamo dal vivo.
+## Le materie di Lidia, per guidarvi dal faldone fino al deposito
 
-## Quattro Moduli, uno da provare
+Le novità di Lidia sono i Moduli verticali di materia. Caricate il faldone o il fascicolo: Lidia lo analizza in automatico, legge tutti i documenti, li organizza e li rinomina, redige gli atti e prepara le buste per il deposito.
+In esclusiva per voi, una prova gratuita dei nuovi Moduli.
+Accanto al testo: quattro box con icona (Penale, Civile, Due Diligence, Recupero del Credito).
+CTA con freccia in giù: Scoprite come funziona un Modulo → #strumenti
 
-Penale · Civile · Due Diligence · Recupero del Credito
+## Un fascicolo, cinque strumenti (da trailgun.ai, da verificare con il prodotto; a righe, senza etichette)
 
-Quale provare lo scegliamo insieme, in base al vostro lavoro.
+Gli stessi in ogni Modulo: ciascuno lavora sul fascicolo e lascia traccia delle sue fonti.
+- Analisi del fascicolo — Ogni documento letto, classificato e collegato, anche le scansioni; gli audio trascritti. Ne escono la relazione, l'indice e la ricerca nei documenti. (Relazione · Scansioni · Trascrizioni)
+- Domande al fascicolo — «Trova tutte le volte che…»: risposte con il documento e la pagina, su tutto il fascicolo o sui documenti scelti. (Documento e pagina · Contesto normativo)
+- Funzioni di materia — Analisi pronte per materia, che girano da sole sul fascicolo. Ogni risultato è una segnalazione con la sua fonte. (Cronologia · Contraddizioni · Prescrizione)
+- Redazione degli atti — Gli atti dai modelli dello studio, con gli allegati presi dal fascicolo. Poi la revisione in Word e la busta per il deposito. (Allegati · Word · Deposito)
+- Flussi — La pratica avanza nei passaggi dello studio: approvazioni interne, richieste al cliente, scadenze. (Ruoli · Scadenze · Approvazioni)
 
-## Come funziona la prova
+## Quattro Moduli, da provare in anteprima
 
-1. Scegliamo insieme il Modulo più utile al vostro studio.
-2. Lo attiviamo e lo provate su un fascicolo vero.
-3. Vi mostriamo tutte le sue funzionalità, quando preferite.
+Provate subito uno dei nuovi Moduli a disposizione. Quale provare lo scegliamo insieme, in base al vostro lavoro.
+(Schede senza foto.)
+- Penale — Imputazioni messe a confronto con le prove, il percorso delle intercettazioni, il brogliaccio confrontato con gli audio e una scheda per ogni imputato. (Intercettazioni · Contraddizioni · Prescrizione)
+- Civile — Dal faldone del cliente alla relazione sulla pratica: i fatti in ordine di tempo, le contraddizioni segnalate, gli atti con gli allegati presi dal fascicolo. (Cronologia dei fatti · Relazione sulla pratica · Atti con allegati)
+- Due Diligence — Questionari applicati a interi portafogli, una risposta alla volta, ciascuna con il documento e la pagina da cui viene. (Portafogli · Questionari · Documento e pagina)
+- Recupero del Credito — Dal credito documentato al ricorso per decreto ingiuntivo, con conteggi e allegati. E l'insinuazione al passivo costruita sui documenti del credito. (Decreto ingiuntivo · Insinuazione al passivo · Garanzie pubbliche)
+Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non va nominato in pagina.
 
-## E il resto di Lidia cambia con loro
+## Da qui alla nuova Lidia (sfondo: corridoio di uffici vetrati, sfocato)
 
-- Un'unica chat che capisce la richiesta e verifica le fonti di ogni risposta.
-- Una ricerca legale più completa, per quando vi serve un vero e proprio parere.
-- Skill di Lidia pronte all'uso per i lavori più frequenti.
-- Le vostre skill, create sui modelli del vostro studio, anche con il nostro supporto.
-- Lidia dentro Claude, ChatGPT e Copilot, con il connettore.
+1. Adesso — Scegliete — Scegliete il Modulo che preferite: lo attiviamo subito per il vostro studio.
+2. Subito dopo — Provate — Lo provate su un fascicolo vero del vostro studio e vedete come lavora.
+3. Quando preferite — In anteprima — Vi mostriamo la nuova Lidia in anteprima, tutte le novità, e vi facciamo formazione.
+4. Inizio febbraio — Siete pronti — Al passaggio siete già operativi. In caso di necessità fissiamo altri incontri formativi di approfondimento.
 
-## Pronti dal primo giorno
+## Andiamo avanti insieme. (ancora #prova)
 
-A inizio febbraio fissiamo con voi un incontro di approfondimento sulla nuova Lidia, così potete usarla a pieno fin da subito.
-
-## Richiedi la prova (modulo, ancora `#prova`)
-
-Lasciateci i vostri contatti: vi chiamiamo per scegliere il Modulo e attivarlo.
-
-Campi: Nome · Cognome · Studio · Email · Telefono · Modulo di interesse (facoltativo: Penale / Civile / Due Diligence / Recupero del Credito / Lo scegliamo insieme) · Consenso privacy.
-Pulsante: Richiedi la prova.
-Dopo l'invio: «Grazie. Vi contattiamo a breve per attivare la prova.»
-
-Sotto il modulo: Preferite scriverci o chiamarci? [EMAIL] · [TELEFONO]
+Niente da compilare: scegliete come preferite andare avanti, al resto pensiamo noi.
+- Vi richiamiamo noi — Un clic e vi chiamiamo per scegliere il Modulo e preparare la prova. [Richiamatemi] → «Fatto. Vi chiamiamo a breve.»
+- Rispondete alla nostra mail — Scriveteci direttamente nella mail che vi abbiamo mandato.
+- Chiamateci — +39 010 000 0000 (numero fittizio) · Emanuela Semino
 
 ---
 
-## Note per la build (non sono copy)
+## Note per la build
 
-- Unica landing del sito con fotografie: eccezione approvata il 04/12/2026 (`docs/decisioni.md`). Stile pulito, luce naturale, persone.
-- Foto (Unsplash License, uso commerciale libero, attribuzione non obbligatoria):
-  - hero: **da scegliere** (ambiente professionale, non domestico: la prima proposta è stata scartata il 04/12)
-  - come funziona la prova: «Two colleagues discussing work at a table», blue sky — unsplash.com/photos/XJ0afa1D6ZU
-  - incontro di febbraio: «Colleagues collaborating around a table in an office», Vitaly Gariev — unsplash.com/photos/yM3blOV977Q
-  - Moduli: **segnaposto**, foto da trovare.
-- File in `theme/lidia/assets/images/anteprima/`, WebP in due larghezze; hero senza lazy load, le altre lazy.
-- «Nome e cognome» diventa Nome + Cognome: Delera li vuole separati.
-- Il titolo «Come funziona la prova» è il nome della sezione nel brief (il brief non ne dava uno).
-- Bottone della testata: «Richiedi la prova» (`lidia_lp_cta`).
-- Prima della produzione: sostituire [EMAIL] e [TELEFONO] e la foto dei Moduli (o togliere il riquadro).
-- Link nella mail: `https://lidiatech.ai/lp/anteprima-studi/?utm_source=email&utm_medium=email-personale&utm_campaign=anteprima-nuova-lidia`.
+- Immagini: hero Envato (riunione in ufficio vetrato al tramonto), licenza Envato. Foto Envato fornite da Gianluca il 09/12: sfondo del percorso (corridoio vetrato) come sfondo a tutta sezione con velo scuro. La foto del contatto (due professioniste al portatile) è stata tolta il 09/12: la sezione è senza foto. Moduli: quattro box con icona, senza foto.
+- «Richiamatemi»: POST /wp-json/lidia/v1/richiamami con l'id del contatto (inc/anteprima.php) → webhook «prova» di Delera, form_origine «Anteprima nuova Lidia — Richiamatemi». In Delera serve il ramo del workflow che riconosce questa origine e aggiorna il contatto per id.
+- Evento: lidia_lead, intento anteprima, posizione richiamami.
+- Pagina a scorrimento fluido (link interni), blocchi che compaiono quando entrano nello schermo; tutto spento con «riduci movimento».
+- Link della mail: https://lidiatech.ai/lp/anteprima-studi/?c=<id Delera>&utm_source=email&utm_medium=email-personale&utm_campaign=anteprima-nuova-lidia

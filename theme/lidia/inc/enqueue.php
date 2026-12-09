@@ -53,6 +53,7 @@ function lidia_sezioni() {
 		'lidia-ingresso'   => 'assets/css/sezioni/ingresso.css',
 		'lidia-webinar'    => 'assets/css/sezioni/webinar.css',
 		'lidia-anteprima'  => 'assets/css/sezioni/anteprima.css',
+		'lidia-ap2'        => 'assets/css/sezioni/anteprima-v2.css',
 		'wp:lidia/modulo'  => 'assets/css/sezioni/modulo.css',
 	);
 }
@@ -223,6 +224,30 @@ function lidia_enqueue_sezioni() {
 			LIDIA_URI . '/assets/js/funzioni.js',
 			array(),
 			lidia_versione_file( 'assets/js/funzioni.js' ),
+			true
+		);
+	}
+
+	// Anteprima nuova Lidia (/lp/anteprima-studi/, 09/12/2026): il pulsante «Richiamatemi».
+	// Solo lì; ~2 KB, nessuna dipendenza, in fondo alla pagina.
+	if ( false !== strpos( $contenuto, 'lidia-anteprima' ) ) {
+		wp_enqueue_script(
+			'lidia-anteprima',
+			LIDIA_URI . '/assets/js/anteprima.js',
+			array(),
+			lidia_versione_file( 'assets/js/anteprima.js' ),
+			true
+		);
+	}
+
+	// Anteprima nuova Lidia a schermate (/lp/anteprima-studi-v2/, 09/12/2026): navigazione,
+	// animazioni delle schermate e «Richiamatemi». Solo lì; nessuna dipendenza, in fondo alla pagina.
+	if ( false !== strpos( $contenuto, 'lidia-ap2' ) ) {
+		wp_enqueue_script(
+			'lidia-anteprima-v2',
+			LIDIA_URI . '/assets/js/anteprima-v2.js',
+			array(),
+			lidia_versione_file( 'assets/js/anteprima-v2.js' ),
 			true
 		);
 	}

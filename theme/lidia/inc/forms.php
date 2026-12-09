@@ -19,6 +19,11 @@
  * (clienti invitati a provare un Modulo 2027). Campi propri: Studio al posto di Studio o azienda,
  * niente professione, «Modulo di interesse» facoltativo, solo il consenso privacy.
  *
+ * 09/12/2026: quarto intento del tipo `prova`, `anteprima-clienti`, per la landing
+ * /lp/anteprima-clienti/ (waiting list della nuova Lidia, link nella DEM di auguri ai clienti).
+ * Campi: nome, cognome, studio, email, consenso privacy. Niente telefono, niente professione.
+ * Testi con il tu.
+ *
  * Specifica: docs/11-form-delera.md
  *
  * @package Lidia
@@ -106,14 +111,25 @@ function lidia_modulo_tipo( $tipo ) {
  *
  * @param string $tipo    Tipo già ripulito.
  * @param mixed  $intento Valore grezzo.
- * @return string prova, commerciale o anteprima.
+ * @return string prova, commerciale, anteprima o anteprima-clienti.
  */
 function lidia_modulo_intento( $tipo, $intento ) {
 	if ( 'prova' !== $tipo ) {
 		return 'prova';
 	}
 
-	return in_array( $intento, array( 'commerciale', 'anteprima' ), true ) ? $intento : 'prova';
+	return in_array( $intento, array( 'commerciale', 'anteprima', 'anteprima-clienti' ), true ) ? $intento : 'prova';
+}
+
+/**
+ * Le varianti «corte» del modulo per le landing della nuova Lidia: Studio al posto di
+ * Studio o azienda, niente professione, solo il consenso privacy.
+ *
+ * @param string $intento Intento già ripulito.
+ * @return bool
+ */
+function lidia_modulo_intento_anteprima( $intento ) {
+	return in_array( $intento, array( 'anteprima', 'anteprima-clienti' ), true );
 }
 
 /**
@@ -281,7 +297,7 @@ function lidia_modulo_campagna( $ultimo ) {
  * Da quale modulo arriva il lead, con il nome che usa Delera.
  *
  * @param string $tipo    prova, whitepaper o webinar.
- * @param string $intento prova, commerciale o anteprima.
+ * @param string $intento prova, commerciale, anteprima o anteprima-clienti.
  * @return string
  */
 function lidia_modulo_form_origine( $tipo, $intento ) {
@@ -295,6 +311,11 @@ function lidia_modulo_form_origine( $tipo, $intento ) {
 
 	if ( 'anteprima' === $intento ) {
 		return 'Anteprima nuova Lidia';
+	}
+
+	// 09/12/2026: /lp/anteprima-clienti/, in Delera va nella pipeline dedicata.
+	if ( 'anteprima-clienti' === $intento ) {
+		return 'Anteprima clienti — Waiting list';
 	}
 
 	return 'commerciale' === $intento ? 'Richiesta contatto' : 'Prova gratuita';
@@ -550,8 +571,8 @@ function lidia_modulo_valida( $dati ) {
 	$errori = array();
 	$manca  = __( 'Serve anche questo.', 'lidia' );
 
-	// 04/12/2026: nel modulo `anteprima` la professione non c'è.
-	$obbligatori = 'anteprima' === $dati['intento']
+	// 04/12/2026: nel modulo `anteprima` (e dal 09/12 in `anteprima-clienti`) la professione non c'è.
+	$obbligatori = lidia_modulo_intento_anteprima( $dati['intento'] )
 		? array( 'nome', 'cognome', 'email', 'azienda' )
 		: array( 'nome', 'cognome', 'email', 'azienda', 'professione' );
 
@@ -562,7 +583,8 @@ function lidia_modulo_valida( $dati ) {
 	}
 
 	// 05/10: il telefono è obbligatorio nel modulo prova (anche intento commerciale), non nel whitepaper.
-	if ( 'prova' === $dati['tipo'] && '' === $dati['telefono'] ) {
+	// 09/12/2026: nella waiting list (`anteprima-clienti`) il telefono non c'è.
+	if ( 'prova' === $dati['tipo'] && 'anteprima-clienti' !== $dati['intento'] && '' === $dati['telefono'] ) {
 		$errori['telefono'] = $manca;
 	}
 
@@ -575,7 +597,9 @@ function lidia_modulo_valida( $dati ) {
 	}
 
 	if ( ! $dati['consenso_privacy'] ) {
-		$errori['consenso_privacy'] = __( 'Senza questo consenso non possiamo ricontattarvi.', 'lidia' );
+		$errori['consenso_privacy'] = 'anteprima-clienti' === $dati['intento']
+			? __( 'Senza questo consenso non possiamo iscriverti.', 'lidia' )
+			: __( 'Senza questo consenso non possiamo ricontattarvi.', 'lidia' );
 	}
 
 	return $errori;
@@ -643,7 +667,7 @@ function lidia_modulo_campo( $c ) {
  * @param string $istanza Istanza.
  * @param array  $dati    Valori.
  * @param array  $errori  Errori.
- * @param string $intento Intento: con `anteprima` c'è solo il consenso privacy (04/12/2026).
+ * @param string $intento Intento: con `anteprima` e `anteprima-clienti` c'è solo il consenso privacy.
  * @return string
  */
 function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori, $intento = 'prova' ) {
@@ -677,7 +701,7 @@ function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori, $intento = 'pro
 
 	$html .= '</p>';
 
-	if ( 'anteprima' === $intento ) {
+	if ( lidia_modulo_intento_anteprima( $intento ) ) {
 		return $html . '</div>';
 	}
 
@@ -697,12 +721,13 @@ function lidia_modulo_consensi( $tipo, $istanza, $dati, $errori, $intento = 'pro
  * @param string $posizione hero, footer, inline o vuoto.
  * @param array  $dati      Valori da ripristinare.
  * @param array  $errori    Errori da mostrare.
- * @param string $intento   prova, commerciale o anteprima (solo per il tipo prova).
+ * @param string $intento   prova, commerciale, anteprima o anteprima-clienti (solo per il tipo prova).
  * @return string
  */
 function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $errori = array(), $intento = 'prova' ) {
 	$intento   = lidia_modulo_intento( $tipo, $intento );
-	$anteprima = 'anteprima' === $intento;
+	$anteprima = lidia_modulo_intento_anteprima( $intento );
+	$clienti   = 'anteprima-clienti' === $intento;
 
 	$dati = wp_parse_args(
 		$dati,
@@ -794,7 +819,8 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		'aiuto'        => ( 'prova' === $tipo && 'prova' === $intento ) ? __( 'Usiamo questo indirizzo per gli accessi alla prova.', 'lidia' ) : '',
 	);
 
-	if ( 'prova' === $tipo ) {
+	// 09/12/2026: nella waiting list il telefono non c'è.
+	if ( 'prova' === $tipo && ! $clienti ) {
 		$campi[] = array(
 			'nome'         => 'telefono',
 			'etichetta'    => __( 'Telefono', 'lidia' ),
@@ -805,7 +831,9 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		);
 	}
 
-	if ( $anteprima ) {
+	if ( $clienti ) {
+		// Nome, cognome, studio, email: già tutti in elenco.
+	} elseif ( $anteprima ) {
 		$campi[] = array(
 			'nome'         => 'modulo_interesse',
 			'etichetta'    => __( 'Modulo di interesse', 'lidia' ),
@@ -841,6 +869,9 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		$commerciale = '';
 	} elseif ( 'webinar' === $tipo ) {
 		$prova       = __( 'Iscriviti al webinar', 'lidia' );
+		$commerciale = '';
+	} elseif ( $clienti ) {
+		$prova       = __( 'Entra in waiting list', 'lidia' );
 		$commerciale = '';
 	} elseif ( $anteprima ) {
 		$prova       = __( 'Richiedi la prova', 'lidia' );
@@ -912,6 +943,15 @@ function lidia_modulo_conferma( $esito ) {
 		$html .= '<p>' . ( $teams
 			? esc_html__( 'A breve riceverai da Microsoft Teams la mail con il link per partecipare.', 'lidia' )
 			: esc_html__( 'Ti mandiamo via email il link per partecipare.', 'lidia' ) ) . '</p>';
+
+		return $html . '</div>';
+	}
+
+	// 09/12/2026: waiting list /lp/anteprima-clienti/, testo approvato da Gianluca. Link e invito in
+	// calendario li manda il workflow di Delera della pipeline dedicata.
+	if ( isset( $esito['intento'] ) && 'anteprima-clienti' === $esito['intento'] ) {
+		$html .= '<h3>' . esc_html__( 'Grazie, sei in waiting list.', 'lidia' ) . '</h3>';
+		$html .= '<p>' . esc_html__( 'Riceverai via email il link e l’invito in calendario per partecipare all’anteprima.', 'lidia' ) . '</p>';
 
 		return $html . '</div>';
 	}

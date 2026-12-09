@@ -1,0 +1,82 @@
+---
+title: "La nuova Lidia sta arrivando."
+slug: lp/anteprima-studi-v2
+tipo: landing
+robots: noindex, nofollow
+uso: alternativa a /lp/anteprima-studi/ (link personale nella mail di Emanuela Semino ai clienti, ?c=<id contatto Delera>); si sceglie una delle due e si adatta l'URL
+online: 2026-12-16
+stato: dal prototipo approvato in chat il 09/12/2026 (rev. 19:00). Una schermata alla volta, passaggio a sipario. Niente titoletti sopra i titoli
+---
+
+## Copertina
+Logo Lidia enorme in basso, tagliato dal bordo, sfumato da destra (blu) a sinistra (chiaro) su tutta la parola. Titolo e bottone in alto a sinistra.
+H1: La nuova Lidia sta arrivando.
+Bottone: Scopri le novità
+
+## Anteprima (foto: ufficio vetrato al tramonto, hero-1920)
+Pillola: Anteprima riservata
+H2: La tua piattaforma, i tuoi agenti. («i tuoi agenti.» in blu)
+Interpreta le richieste e porta a termine anche le attività complesse, fino al risultato, adeguandosi a come lavora il vostro studio. Ecco in anteprima cosa arriva con la nuova Lidia.
+
+## Tre novità
+H2: Tre novità, sempre il tuo metodo.
+- Agentica — Una chat unica, le skill di Lidia e le skill specialistiche.
+- Connettore MCP — Lidia dentro le AI che già usate.
+- Moduli verticali — Dal faldone al deposito, per materia.
+Da qui in poi, in alto a destra, l'indice dei tre layer con acceso quello della sezione.
+
+## Agentica
+H2: Una chat unica, con le skill.
+Barra che scrive: Analizza questo contratto di locazione · Trova la giurisprudenza recente sul licenziamento per giusta causa · Redigi una diffida ad adempiere
+Sotto la barra: Skill attiva — Analisi · Ricerca · Diffida · modello dello studio (si accende quella della richiesta; l'ultima è personalizzata)
+- Skill di Lidia — Lavori frequenti già impostati: li attivate nella chat e gli agenti di Lidia li svolgono.
+- Skill personalizzate — Quelle del vostro studio, costruite sui vostri modelli e sui vostri playbook.
+
+## Connettore MCP
+H2: Gli agenti di Lidia, dentro le AI che già usate.
+Da Claude, ChatGPT o Copilot richiamate gli agenti di Lidia: cercano, analizzano e redigono per voi, con le fonti di Lidia.
+Loghi con nome: Claude, ChatGPT, Copilot (logo Copilot mancante: segnaposto). Nessun esempio di chat.
+
+## Moduli verticali (tutto centrato)
+H2: Dal faldone al deposito.
+Caricate il faldone: Lidia fa il resto.
+Passaggi con icona: Caricate il faldone · Lidia legge tutti i documenti · Li organizza · Redige gli atti · Prepara la busta per il deposito
+
+## Quattro materie (titolo a sinistra, schede a destra)
+H2: Quattro materie, / da provare / in anteprima.
+Quale provare lo scegliamo insieme, in base al vostro lavoro.
+- Penale — Imputazioni messe a confronto con le prove, il percorso delle intercettazioni, il brogliaccio confrontato con gli audio e una scheda per ogni imputato.
+- Civile — Dal faldone del cliente alla relazione sulla pratica: i fatti in ordine di tempo, le contraddizioni segnalate, gli atti con gli allegati presi dal fascicolo.
+- Due Diligence — Questionari applicati a interi portafogli, una risposta alla volta, ciascuna con il documento e la pagina da cui viene.
+- Recupero del Credito — Dal credito documentato al ricorso per decreto ingiuntivo, con conteggi e allegati. E l'insinuazione al passivo costruita sui documenti del credito.
+
+## Cinque strumenti (titolo a sinistra, righe a destra)
+H2: Un fascicolo, / cinque strumenti.
+Gli stessi in ogni Modulo: ciascuno lavora sul fascicolo e lascia traccia delle sue fonti.
+Solo titolo e descrizione, senza contenuti visivi:
+- Analisi del fascicolo — Ogni documento letto, classificato e collegato, anche le scansioni; gli audio trascritti. Ne escono la relazione, l'indice e la ricerca nei documenti.
+- Domande al fascicolo — «Trova tutte le volte che…»: risposte con il documento e la pagina, su tutto il fascicolo o sui documenti scelti.
+- Funzioni di materia — Analisi pronte per materia, che girano da sole sul fascicolo. Ogni risultato è una segnalazione con la sua fonte.
+- Redazione degli atti — Gli atti dai modelli dello studio, con gli allegati presi dal fascicolo. Poi la revisione in Word e la busta per il deposito.
+- Flussi — La pratica avanza nei passaggi dello studio: approvazioni interne, richieste al cliente, scadenze.
+Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non va nominato in pagina.
+
+## Da qui alla nuova Lidia (foto: portatile, contatto-1280)
+1. Adesso — Scegliete — Il Modulo che preferite: lo attiviamo subito per il vostro studio.
+2. Subito dopo — Provate — Su un fascicolo vero del vostro studio, per vedere come lavora.
+3. Quando preferite — In anteprima — Vi mostriamo tutte le novità e vi facciamo formazione.
+4. Inizio febbraio — Siete pronti — Al passaggio siete già operativi.
+
+## Andiamo avanti insieme. (foto: corridoio vetrato, percorso-1920; ancora #prova)
+Niente da compilare: scegliete come preferite.
+- Vi richiamiamo noi — Un clic e vi chiamiamo per scegliere il Modulo e preparare la prova. [Richiamatemi] → «Fatto. Vi chiamiamo a breve.»
+- Rispondete alla mail — Scriveteci direttamente nella mail che vi abbiamo mandato.
+- Chiamateci — +39 010 000 0000 (numero fittizio) · Emanuela Semino
+In fondo: note legali (testata e piede delle landing nascosti su questa pagina).
+
+---
+
+## Note per la build
+- Una schermata alla volta (.ap2-s): bottone, rotella, frecce, swipe, pallini. Su mobile la schermata più alta dello schermo prima scorre. Senza JS torna una pagina normale.
+- File: `pagine/lp-anteprima-studi-v2.html` (un blocco HTML), `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `inc/enqueue.php` (classe `lidia-ap2`).
+- «Richiamatemi»: stessa rotta di /lp/anteprima-studi/ (inc/anteprima.php), evento lidia_lead intento anteprima posizione richiamami.
