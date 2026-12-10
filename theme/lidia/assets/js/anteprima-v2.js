@@ -1,5 +1,5 @@
 /**
- * Anteprima nuova Lidia, versione a schermate — /lp/anteprima-studi-v2/ (09/12/2026).
+ * Anteprima nuova Lidia a schermate — /lp/anteprima-studi-v2/ (09/12/2026) e /lp/anteprima-clienti/ (10/12/2026).
  *
  * La pagina è una sequenza di schermate intere (.ap2-s): se ne vede una alla volta e si passa
  * alla successiva con il bottone, la rotella, le frecce, lo swipe o i pallini a destra.
@@ -31,36 +31,41 @@
 	/* ---------- Pallini ---------- */
 
 	var punti = radice.querySelector( '.ap2-punti' );
-	punti.innerHTML = S.map( function ( s, i ) {
-		return '<button type="button" data-vai="' + i + '" aria-label="' + s.getAttribute( 'data-nome' ) + '"><em>' + s.getAttribute( 'data-nome' ) + '</em><i></i></button>';
-	} ).join( '' );
+	// Il nome di ogni pallino: data-nome della schermata, altrimenti il suo titolo.
+	S.forEach( function ( s, i ) {
+		var titolo = s.querySelector( 'h1, h2' );
+		var nome = s.getAttribute( 'data-nome' ) || ( titolo ? titolo.textContent.trim() : String( i + 1 ) );
+		var b = document.createElement( 'button' );
+		b.type = 'button';
+		b.setAttribute( 'data-vai', i );
+		b.setAttribute( 'aria-label', nome );
+		var em = document.createElement( 'em' );
+		em.textContent = nome;
+		b.appendChild( em );
+		b.appendChild( document.createElement( 'i' ) );
+		punti.appendChild( b );
+	} );
 	var pallini = Array.prototype.slice.call( punti.children );
 
 	/* ---------- Indice fisso delle tre novità ---------- */
 
-	var CAPITOLI = {
-		agentica: [ 0, 'Agentica', 'Chat unica e skill' ],
-		mcp: [ 1, 'Connettore MCP', 'Lidia dentro le AI' ],
-		moduli: [ 2, 'Moduli verticali', 'Dal faldone al deposito' ],
-		materie: [ 2, 'Moduli verticali', 'Quattro materie' ],
-		strumenti: [ 2, 'Moduli verticali', 'Cinque strumenti' ]
-	};
+	// Le schermate dei capitoli hanno data-cap (0, 1, 2: il layer acceso), data-cap-nome e data-cap-sotto.
 	var mini = Array.prototype.slice.call( radice.querySelectorAll( '.ap2-mini button' ) );
 	var miniNome = radice.querySelector( '.ap2-mini .ap2-nome' );
 
-	function capitolo( id ) {
-		var c = CAPITOLI[ id ];
-		if ( ! c ) {
+	function capitolo( s ) {
+		if ( ! s.hasAttribute( 'data-cap' ) || ! miniNome ) {
 			radice.removeAttribute( 'data-cap' );
 			return;
 		}
-		radice.setAttribute( 'data-cap', c[ 0 ] );
+		var k = Number( s.getAttribute( 'data-cap' ) );
+		radice.setAttribute( 'data-cap', k );
 		mini.forEach( function ( b ) {
-			b.classList.toggle( 'acceso', Number( b.getAttribute( 'data-k' ) ) === c[ 0 ] );
+			b.classList.toggle( 'acceso', Number( b.getAttribute( 'data-k' ) ) === k );
 		} );
-		miniNome.textContent = c[ 1 ];
+		miniNome.textContent = s.getAttribute( 'data-cap-nome' ) || '';
 		var sotto = document.createElement( 'small' );
-		sotto.textContent = c[ 2 ];
+		sotto.textContent = s.getAttribute( 'data-cap-sotto' ) || '';
 		miniNome.appendChild( sotto );
 	}
 
@@ -113,7 +118,7 @@
 		}
 
 		avvia( dopo.id );
-		capitolo( dopo.id );
+		capitolo( dopo );
 
 		setTimeout( function () {
 			blocco = false;
