@@ -8,6 +8,9 @@ Tipo: `page`, `landing`, `webinar`, `tema`, `yoast`. File: blocchi in `pagine/`.
 
 | Data | Tipo | Voce | File | Nota |
 |---|---|---|---|---|
+| 10/12/2026 | tema | `assets/js/anteprima-v2.js` | - | solo produzione |
+| 10/12/2026 | tema | `assets/css/sezioni/anteprima-v2.css` | - | solo produzione |
+| 10/12/2026 | landing | `anteprima-clienti` | `lp-anteprima-clienti.html` | solo produzione |
 
 ## Solo su staging (lavori non pubblicati)
 

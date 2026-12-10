@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 10/12/2026 11:42 | produzione | Anteprima clienti a schermate | `pagine/lp-anteprima-clienti.html`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js` | `~/backup-pagine/produzione-20261210-114215` |
 | 09/12/2026 19:04 | produzione | Anteprima nuova Lidia a schermate (v2) | `pagine/lp-anteprima-studi-v2.html`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `theme/lidia/inc/enqueue.php` | `~/backup-pagine/produzione-20261209-190408` |
 | 09/12/2026 19:02 | staging | Anteprima nuova Lidia a schermate (v2) | `pagine/lp-anteprima-studi-v2.html`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `theme/lidia/inc/enqueue.php` | `~/backup-pagine/staging-20261209-190212` |
 | 09/12/2026 18:42 | staging | Anteprima nuova Lidia a schermate (v2) | `pagine/lp-anteprima-studi-v2.html`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `theme/lidia/inc/enqueue.php` | `~/backup-pagine/staging-20261209-184236` |

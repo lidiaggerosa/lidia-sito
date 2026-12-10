@@ -206,6 +206,24 @@ body:has(.lidia-ap2) .lidia-testata-lp,body:has(.lidia-ap2) .lidia-piede-lp{disp
 .ap2-cinque b{font-size:clamp(20px,1.7vw,24px)}.ap2-cinque p{font-size:15px}
 @media(max-width:900px){.ap2-mt,.ap2-st5{grid-template-columns:minmax(0,1fr)}.ap2-cinque li{grid-template-columns:minmax(0,1fr)}}
 
+/* /lp/anteprima-clienti/: schermata della piattaforma, ricerca, percorso a tre tappe, waiting list */
+.lidia-ap2>*,.lidia-ap2 .ap2-s{margin-block:0}
+.ap2-ap .ap2-btn{margin-top:6px}
+#piattaforma{background:radial-gradient(70% 60% at 50% 75%,#1d2a8a,var(--notte) 70%)}
+.ap2-sc{width:min(1100px,100%);display:grid;gap:clamp(24px,4vh,40px);justify-items:center;text-align:center}
+.ap2-sc .ap2-tit p{color:var(--chiaro2);font-size:19px}
+.ap2-schermo{margin:0;width:min(1100px,100%,calc((100vh - 340px) * 2.3));padding:8px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 40px 120px rgba(80,95,230,.45);opacity:0;transform:perspective(1600px) rotateX(26deg) scale(.9) translateY(50px);transition:transform 1.6s var(--ease) .5s,opacity 1s ease .5s}
+.ap2-s.on .ap2-schermo{opacity:1;transform:none}
+.ap2-schermo img{display:block;width:100%;height:auto;border-radius:10px}
+#ricerca{background:linear-gradient(180deg,var(--notte2),var(--notte))}
+.ap2-linea-tre{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ap2-isc{position:relative;width:min(1200px,100%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.ap2-isc-testo{display:grid;gap:18px}.ap2-isc-testo p{color:#D5D9F7;font-size:19px;max-width:44ch}
+.ap2-iscrizione .lidia-form-box{background:#fff;border:0;border-radius:18px;padding:clamp(18px,2.5vw,30px);color:#0F133A;box-shadow:0 40px 100px rgba(0,0,0,.4)}
+@media(max-width:860px){.ap2-isc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.ap2-linea-tre{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.ap2-schermo{width:100%}}
+
 /* Senza JS: pagina normale */
 html:has(.lidia-ap2:not(.ap2-pronto)),body:has(.lidia-ap2:not(.ap2-pronto)){height:auto;overflow:auto}
 .lidia-ap2:not(.ap2-pronto) .ap2-s{position:relative;visibility:visible;clip-path:none;min-height:100vh}
