@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 15/12/2026 15:06 | produzione | Date: dopo le feste | `pagine/lp-anteprima-studi.html`, `theme/lidia/inc/forms.php` | `~/backup-pagine/produzione-20261215-150637` |
 | 15/12/2026 14:25 | produzione | Logo Copilot | `pagine/lp-anteprima-clienti.html` | `~/backup-pagine/produzione-20261215-142546` |
 | 15/12/2026 14:24 | produzione | Anteprima studi a schermate, modulo, webhook Nuova Lidia | `pagine/lp-anteprima-studi.html`, `theme/lidia/inc/forms.php`, `theme/lidia/inc/delera.php`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `theme/lidia/assets/images/loghi-ai/copilot.png` | `~/backup-pagine/produzione-20261215-142440` |
 | 14/12/2026 11:43 | produzione | Anteprima clienti aspirazionale | `pagine/lp-anteprima-clienti.html`, `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js` | `~/backup-pagine/produzione-20261214-114337` |

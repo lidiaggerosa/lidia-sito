@@ -960,10 +960,10 @@ function lidia_modulo_conferma( $esito ) {
 		return $html . '</div>';
 	}
 
-	// 04/12/2026: landing /lp/anteprima-studi/, testo approvato da Gianluca.
+	// 04/12/2026: landing /lp/anteprima-studi/, testo approvato da Gianluca (15/12: «dopo le feste»).
 	if ( isset( $esito['intento'] ) && 'anteprima' === $esito['intento'] ) {
 		$html .= '<h3>' . esc_html__( 'Grazie.', 'lidia' ) . '</h3>';
-		$html .= '<p>' . esc_html__( 'Vi contattiamo a breve per attivare la prova.', 'lidia' ) . '</p>';
+		$html .= '<p>' . esc_html__( 'Vi contattiamo per attivare la prova dopo le feste.', 'lidia' ) . '</p>';
 
 		return $html . '</div>';
 	}

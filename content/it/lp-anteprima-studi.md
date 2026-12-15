@@ -62,17 +62,17 @@ Solo titolo e descrizione, senza contenuti visivi:
 Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non va nominato in pagina.
 
 ## Da qui alla nuova Lidia (foto: portatile, contatto-1280)
-1. Adesso — Scegliete — Il Modulo che preferite: lo attiviamo subito per il vostro studio.
-2. Subito dopo — Provate — Su un fascicolo vero del vostro studio, per vedere come lavora.
+1. Adesso — Scegliete — Il Modulo che preferite: lo attiviamo dopo le feste per il vostro studio.
+2. Dopo l’attivazione — Provate — Su un fascicolo vero del vostro studio, per vedere come lavora.
 3. Quando preferite — In anteprima — Vi mostriamo tutte le novità e vi facciamo formazione.
-4. Inizio febbraio — Siete pronti — Al passaggio siete già operativi.
+4. Al passaggio — Siete pronti — Siete già operativi con la nuova Lidia.
 
 ## Andiamo avanti insieme. (foto: corridoio vetrato, percorso-1920; ancora #prova)
 Testo a sinistra, modulo a destra (dal 15/12/2026 al posto di «Richiamatemi»).
 Lasciateci i vostri dati: vi richiamiamo noi per scegliere il Modulo e preparare la prova.
 Preferite parlarne subito? +39 334 669 3395 · Emanuela Semino
 Modulo `lidia/modulo` tipo prova, intento `anteprima`: Nome, Cognome, Studio, Telefono, consenso privacy. Bottone: Richiedi la prova
-Conferma: Grazie. Vi contattiamo a breve per attivare la prova.
+Conferma: Grazie. Vi contattiamo per attivare la prova dopo le feste.
 Delera: webhook «Nuova Lidia» (LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA), form_origine «Anteprima nuova Lidia».
 In fondo: note legali (testata e piede delle landing nascosti su questa pagina).
 
