@@ -40,11 +40,11 @@ Loghi: Claude, ChatGPT, Copilot
 
 ## Sarai tra i primi. (foto portatile, contatto-1280)
 1. Adesso — Entra in waiting list — Ti teniamo un posto all’anteprima.
-2. A gennaio — Vedila per primo — All’anteprima riservata ai clienti ti mostriamo tutte le novità.
-3. Inizio febbraio — Si parte — Lavori già con la nuova Lidia e, se serve, ti affianchiamo con altri incontri formativi.
+2. Prima del lancio — Vedila per primo — All’anteprima riservata ai clienti ti mostriamo tutte le novità.
+3. Al passaggio — Si parte — Lavori già con la nuova Lidia e, se serve, ti affianchiamo con altri incontri formativi.
 
 ## Voglio essere tra i primi. (ancora #prova, foto corridoio)
-Entra in waiting list: ti invitiamo all’anteprima di gennaio, riservata ai clienti. La data te la comunichiamo a inizio gennaio.
+Entra in waiting list: ti invitiamo all’anteprima riservata ai clienti. La data te la comunichiamo dopo le feste.
 Modulo `lidia/modulo` tipo prova, intento `anteprima-clienti`: Nome, Cognome, Studio, Email, consenso privacy.
 Bottone: Entra in waiting list
 Conferma: Grazie, sei in waiting list. Riceverai via email il link e l'invito in calendario per partecipare all'anteprima.

@@ -1,5 +1,5 @@
 # STATO — lidiatech.ai
-Aggiornato: 02/12/2026 · Ultimo rilascio in produzione: 26/11/2026
+Aggiornato: 15/12/2026 · Ultimo rilascio in produzione: 15/12/2026
 
 ## Pagine live
 Sorgenti in `pagine/`.
@@ -20,6 +20,8 @@ Sorgenti in `pagine/`.
 | `/feedback/` (noindex) | blocco `lidia/feedback` | 29/10 |
 | `/lp/attivita-legali/` · `/lp/ai-legale-studi/` · `/lp/ricerca-giuridica/` (noindex) | `lp-*.html` | 12/10 |
 | `/lp/appuntamento/` (noindex, campagne email) | `lp-appuntamento.html` | 26/11 |
+| `/lp/anteprima-studi/` (noindex, link nella mail di Emanuela agli studi selezionati; a schermate, modulo `anteprima`) | `lp-anteprima-studi.html` | 15/12 |
+| `/lp/anteprima-clienti/` (noindex, link nella DEM di auguri ai clienti; waiting list, modulo `anteprima-clienti`) | `lp-anteprima-clienti.html` | 15/12 |
 | `/en/` · `/en/product/` · `/en/product/mcp-server/` | `en/` | 23/10 |
 | `/en/security/` · `/en/pricing/` · `/en/free-trial/` · `/en/company/` · `/en/contact/` · `/en/company/careers/` | `en/` | 07/10 |
 
@@ -30,7 +32,10 @@ Sorgenti in `pagine/`.
 - Overview: `/aziende/`, `/studi-professionali/`
 
 ## Aperti
-- Jetpack attivo in produzione dal 27/11 (MCP: lettura completa, scrittura solo contenuti). Connettore WordPress.com da ricollegare: il sito è collegato a un account WordPress.com diverso da quello usato in Claude
+- Jetpack attivo in produzione dal 27/11 (MCP: lettura completa, scrittura solo contenuti). Connettore WordPress.com ricollegato il 15/12 con gerosa@lidiatech.ai
+- Landing anteprima: flusso Delera nella pipeline «Nuova Lidia» da creare; poi `LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA` in `wp-config.php` (produzione; su staging un flusso di prova). Finché manca, gli invii passano dal webhook della prova
+- `/lp/anteprima-clienti/`: data dell’anteprima di gennaio da comunicare a inizio gennaio (in pagina non c’è)
+- Cartella: cancellare `pagine/lp-anteprima-studi-v2.html` e `content/it/lp-anteprima-studi-v2.md` (la pagina `/lp/anteprima-studi-v2/` è nel cestino dal 15/12). Prima versione archiviata in `lavori/lp-anteprima-studi-v1.*`
 - Privacy policy: aggiungere Automattic (Jetpack) e SiteGround Spain S.L. tra i fornitori; confermare Microsoft Ireland Operations Limited
 - `/lp/appuntamento/`: riquadro webinar del 9/12 da togliere o aggiornare dopo il 9/12
 - Pipeline Delera «Webinar»: dopo il 9/12 spostare Ha partecipato / Non ha partecipato e passare a sales
