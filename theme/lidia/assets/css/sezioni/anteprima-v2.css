@@ -240,13 +240,20 @@ body.admin-bar .lidia-ap2 .ap2-marchio,body.admin-bar .lidia-ap2 .ap2-mini{margi
 .lidia-ap2 .ap2-legale a{color:inherit;text-decoration:underline}
 @media(max-width:700px){.lidia-ap2 .ap2-legale{position:static;margin-top:10px}}
 
-/* 15/12/2026: link fisso al modulo su ogni schermata tranne l'ultima (accanto al marchio; in copertina al suo posto). */
-.ap2-alform{position:fixed;top:24px;left:calc(max(4vw,18px) + 96px);z-index:10;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid currentColor;border-radius:999px;font:600 14px/1 var(--wp--preset--font-family--testo);color:var(--chiaro);text-decoration:none;transition:left .6s,color .6s,background .3s,opacity .4s}
+/* 15/12/2026: link fissi al modulo su ogni schermata (accanto al marchio; in copertina al suo posto).
+   Quello verso #prova sparisce sull'ultima schermata; sulla landing clienti il secondo porta alla prova di /lp/anteprima-studi/. */
+.ap2-alforms{position:fixed;top:24px;left:calc(max(4vw,18px) + 96px);z-index:10;display:flex;gap:8px;color:var(--chiaro);transition:left .6s,color .6s}
+.ap2-alform{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid currentColor;border-radius:999px;font:600 14px/1 var(--wp--preset--font-family--testo);color:inherit;text-decoration:none;white-space:nowrap;transition:background .3s}
 .ap2-alform:hover,.ap2-alform:focus-visible{background:rgba(255,255,255,.12)}
-.lidia-ap2.chiaro-on .ap2-alform{color:var(--ink)}
+.ap2-alform .ap2-corto{display:none}
+.ap2-alprova{background:var(--chiaro);color:var(--ink);border-color:var(--chiaro)}
+.ap2-alprova:hover,.ap2-alprova:focus-visible{background:#fff}
+.lidia-ap2.chiaro-on .ap2-alforms{color:var(--ink)}
 .lidia-ap2.chiaro-on .ap2-alform:hover{background:rgba(0,0,0,.05)}
-.lidia-ap2.cover .ap2-alform{left:max(4vw,18px)}
-.lidia-ap2.fine .ap2-alform{opacity:0;pointer-events:none}
-.lidia-ap2:not(.ap2-pronto) .ap2-alform{display:none}
-body.admin-bar .lidia-ap2 .ap2-alform{margin-top:32px}
-@media(max-width:700px){.ap2-alform{top:16px;left:calc(max(4vw,18px) + 78px);font-size:13px;padding:6px 12px}.ap2-mini .ap2-nome{display:none}}
+.lidia-ap2.chiaro-on .ap2-alprova{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lidia-ap2.chiaro-on .ap2-alprova:hover{background:var(--ink);opacity:.9}
+.lidia-ap2.cover .ap2-alforms{left:max(4vw,18px)}
+.lidia-ap2.fine .ap2-alform[href="#prova"]{display:none}
+.lidia-ap2:not(.ap2-pronto) .ap2-alforms{display:none}
+body.admin-bar .lidia-ap2 .ap2-alforms{margin-top:32px}
+@media(max-width:700px){.ap2-alforms{top:16px;left:calc(max(4vw,18px) + 74px);gap:6px}.ap2-alform{font-size:13px;padding:6px 11px}.ap2-alforms:has(.ap2-alprova) .ap2-lungo{display:none}.ap2-alforms:has(.ap2-alprova) .ap2-corto{display:inline}.ap2-mini .ap2-nome{display:none}.lidia-ap2:has(.ap2-alprova) .ap2-mini{display:none}}
