@@ -33,8 +33,8 @@ Sorgenti in `pagine/`.
 
 ## Aperti
 - Jetpack attivo in produzione dal 27/11 (MCP: lettura completa, scrittura solo contenuti). Connettore WordPress.com ricollegato il 15/12 con gerosa@lidiatech.ai
-- Landing anteprima: flusso Delera nella pipeline «Nuova Lidia» da creare; poi `LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA` in `wp-config.php` (produzione; su staging un flusso di prova). Finché manca, gli invii passano dal webhook della prova
-- `/lp/anteprima-clienti/`: data dell’anteprima di gennaio da comunicare a inizio gennaio (in pagina non c’è)
+- Landing anteprima: `LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA` in `wp-config.php` di produzione dal 15/12 (pipeline Delera «Nuova Lidia»). Da fare: invio «TEST» su `/lp/anteprima-studi/` e `/lp/anteprima-clienti/`; su staging serve un flusso di prova
+- Landing anteprima: testi senza date dal 15/12 («dopo le feste»); la data dell’anteprima clienti si comunica dopo le feste
 - Cartella: cancellare `pagine/lp-anteprima-studi-v2.html` e `content/it/lp-anteprima-studi-v2.md` (la pagina `/lp/anteprima-studi-v2/` è nel cestino dal 15/12). Prima versione archiviata in `lavori/lp-anteprima-studi-v1.*`
 - Privacy policy: aggiungere Automattic (Jetpack) e SiteGround Spain S.L. tra i fornitori; confermare Microsoft Ireland Operations Limited
 - `/lp/appuntamento/`: riquadro webinar del 9/12 da togliere o aggiornare dopo il 9/12
