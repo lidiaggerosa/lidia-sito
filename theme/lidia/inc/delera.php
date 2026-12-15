@@ -27,10 +27,20 @@ const LIDIA_CARTELLA_RISERVATA = 'riservati';
  *
  * Le URL stanno in wp-config.php: non entrano mai nei file di progetto.
  *
- * @param string $tipo prova, whitepaper o webinar.
+ * 15/12/2026: le richieste della nuova Lidia (intenti `anteprima` e `anteprima-clienti`, e l'eventuale
+ * «Richiamatemi», non più in pagina) vanno al webhook dedicato LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA, pipeline «Nuova Lidia».
+ * Finché la costante non c'è, passano dal webhook della prova: nessuna richiesta si perde.
+ *
+ * @param string $tipo    prova, whitepaper o webinar.
+ * @param string $intento Intento del modulo (solo per il tipo prova).
  * @return string
  */
-function lidia_delera_url( $tipo ) {
+function lidia_delera_url( $tipo, $intento = '' ) {
+	if ( 'prova' === $tipo && in_array( $intento, array( 'anteprima', 'anteprima-clienti' ), true )
+		&& defined( 'LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA' ) && LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA ) {
+		return (string) LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA;
+	}
+
 	$costanti = array(
 		'whitepaper' => 'LIDIA_DELERA_WEBHOOK_WHITEPAPER',
 		'webinar'    => 'LIDIA_DELERA_WEBHOOK_WEBINAR',
@@ -173,7 +183,10 @@ function lidia_delera_attribuzione( $attribuzione ) {
  * @return bool
  */
 function lidia_delera_invia( $payload ) {
-	$url = lidia_delera_url( isset( $payload['tipo'] ) ? $payload['tipo'] : 'prova' );
+	$url = lidia_delera_url(
+		isset( $payload['tipo'] ) ? $payload['tipo'] : 'prova',
+		isset( $payload['intento'] ) ? $payload['intento'] : ''
+	);
 
 	if ( '' === $url ) {
 		return false;

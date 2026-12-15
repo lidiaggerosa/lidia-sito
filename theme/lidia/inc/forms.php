@@ -19,6 +19,8 @@
  * (clienti invitati a provare un Modulo 2027). Campi propri: Studio al posto di Studio o azienda,
  * niente professione, «Modulo di interesse» facoltativo, solo il consenso privacy.
  *
+ * 15/12/2026: il modulo `anteprima` torna su /lp/anteprima-studi/ (versione a schermate) al posto di «Richiamatemi»:
+ * solo Nome, Cognome, Studio, Telefono (niente email, niente Modulo di interesse).
  * 09/12/2026: quarto intento del tipo `prova`, `anteprima-clienti`, per la landing
  * /lp/anteprima-clienti/ (waiting list della nuova Lidia, link nella DEM di auguri ai clienti).
  * Campi: nome, cognome, studio, email, consenso privacy. Niente telefono, niente professione.
@@ -572,9 +574,14 @@ function lidia_modulo_valida( $dati ) {
 	$manca  = __( 'Serve anche questo.', 'lidia' );
 
 	// 04/12/2026: nel modulo `anteprima` (e dal 09/12 in `anteprima-clienti`) la professione non c'è.
-	$obbligatori = lidia_modulo_intento_anteprima( $dati['intento'] )
-		? array( 'nome', 'cognome', 'email', 'azienda' )
-		: array( 'nome', 'cognome', 'email', 'azienda', 'professione' );
+	// 15/12/2026: nel modulo `anteprima` l'email non c'è (si richiama al telefono).
+	if ( 'anteprima' === $dati['intento'] ) {
+		$obbligatori = array( 'nome', 'cognome', 'azienda' );
+	} elseif ( lidia_modulo_intento_anteprima( $dati['intento'] ) ) {
+		$obbligatori = array( 'nome', 'cognome', 'email', 'azienda' );
+	} else {
+		$obbligatori = array( 'nome', 'cognome', 'email', 'azienda', 'professione' );
+	}
 
 	foreach ( $obbligatori as $campo ) {
 		if ( '' === $dati[ $campo ] ) {
@@ -810,14 +817,17 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		$campi[] = $studio;
 	}
 
-	$campi[] = array(
-		'nome'         => 'email',
-		'etichetta'    => $anteprima ? __( 'Email', 'lidia' ) : __( 'Email di lavoro', 'lidia' ),
-		'tipo'         => 'email',
-		'obbligatorio' => true,
-		'autocomplete' => 'email',
-		'aiuto'        => ( 'prova' === $tipo && 'prova' === $intento ) ? __( 'Usiamo questo indirizzo per gli accessi alla prova.', 'lidia' ) : '',
-	);
+	// 15/12/2026: nel modulo `anteprima` l'email non c'è.
+	if ( 'anteprima' !== $intento ) {
+		$campi[] = array(
+			'nome'         => 'email',
+			'etichetta'    => $anteprima ? __( 'Email', 'lidia' ) : __( 'Email di lavoro', 'lidia' ),
+			'tipo'         => 'email',
+			'obbligatorio' => true,
+			'autocomplete' => 'email',
+			'aiuto'        => ( 'prova' === $tipo && 'prova' === $intento ) ? __( 'Usiamo questo indirizzo per gli accessi alla prova.', 'lidia' ) : '',
+		);
+	}
 
 	// 09/12/2026: nella waiting list il telefono non c'è.
 	if ( 'prova' === $tipo && ! $clienti ) {
@@ -834,13 +844,7 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 	if ( $clienti ) {
 		// Nome, cognome, studio, email: già tutti in elenco.
 	} elseif ( $anteprima ) {
-		$campi[] = array(
-			'nome'         => 'modulo_interesse',
-			'etichetta'    => __( 'Modulo di interesse', 'lidia' ),
-			'tipo'         => 'select',
-			'obbligatorio' => false,
-			'voci'         => lidia_modulo_moduli_anteprima(),
-		);
+		// 15/12/2026: il Modulo di interesse non si chiede più: lo si sceglie al telefono.
 	} else {
 		$campi[] = $studio;
 		$campi[] = array(

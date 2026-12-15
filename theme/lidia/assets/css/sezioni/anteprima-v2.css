@@ -1,5 +1,5 @@
 /*
- * anteprima-v2.css — /lp/anteprima-studi-v2/ (09/12/2026).
+ * anteprima-v2.css — /lp/anteprima-studi/ e /lp/anteprima-clienti/ (dal 09/12/2026).
  * La landing dell'anteprima a schermate intere: una alla volta, passaggio a sipario.
  * Tutto sotto .lidia-ap2; testata e piede delle landing sono nascosti su questa pagina
  * (le note legali sono nell'ultima schermata). JS: assets/js/anteprima-v2.js.
@@ -219,6 +219,7 @@ body:has(.lidia-ap2) .lidia-testata-lp,body:has(.lidia-ap2) .lidia-piede-lp{disp
 .ap2-linea-tre{grid-template-columns:repeat(3,minmax(0,1fr))}
 .ap2-isc{position:relative;width:min(1200px,100%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:center}
 .ap2-isc-testo{display:grid;gap:18px}.ap2-isc-testo p{color:#D5D9F7;font-size:19px;max-width:44ch}
+.ap2-isc-testo p.ap2-isc-alt{font-size:16px;color:var(--chiaro2)}.ap2-isc-alt a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
 .ap2-iscrizione .lidia-form-box{background:#fff;border:0;border-radius:18px;padding:clamp(18px,2.5vw,30px);color:#0F133A;box-shadow:0 40px 100px rgba(0,0,0,.4)}
 @media(max-width:860px){.ap2-isc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:800px){.ap2-linea-tre{grid-template-columns:minmax(0,1fr)}}

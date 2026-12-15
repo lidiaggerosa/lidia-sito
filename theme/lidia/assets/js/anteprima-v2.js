@@ -1,5 +1,5 @@
 /**
- * Anteprima nuova Lidia a schermate — /lp/anteprima-studi-v2/ (09/12/2026) e /lp/anteprima-clienti/ (10/12/2026).
+ * Anteprima nuova Lidia a schermate — /lp/anteprima-studi/ (09/12/2026) e /lp/anteprima-clienti/ (10/12/2026).
  *
  * La pagina è una sequenza di schermate intere (.ap2-s): se ne vede una alla volta e si passa
  * alla successiva con il bottone, la rotella, le frecce, lo swipe o i pallini a destra.
@@ -9,8 +9,7 @@
  * Animazione: la barra della chat scrive e accende la skill (Agentica).
  * Con «riduci movimento» i passaggi sono istantanei.
  *
- * «Richiamatemi»: come /lp/anteprima-studi/, POST /wp-json/lidia/v1/richiamami con ?c=<id Delera>
- * (inc/anteprima.php), evento lidia_lead con intento anteprima.
+ * «Richiamatemi» (fino al 14/12/2026): POST /wp-json/lidia/v1/richiamami con ?c=<id Delera>. Dal 15/12 non è più in pagina: senza [data-lidia-richiamami] il codice non fa nulla.
  */
 ( function () {
 	'use strict';
