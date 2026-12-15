@@ -138,8 +138,10 @@
 	} );
 
 	// Vero se la schermata non scorre, o se è già al bordo nella direzione del gesto.
+	// Una schermata con overflow nascosto (la copertina) non scorre anche se il contenuto è più alto.
 	function alBordo( s, verso ) {
-		if ( s.scrollHeight - s.clientHeight < 4 ) {
+		var oy = window.getComputedStyle( s ).overflowY;
+		if ( 'hidden' === oy || 'visible' === oy || s.scrollHeight - s.clientHeight < 4 ) {
 			return true;
 		}
 		return verso > 0 ? s.scrollTop + s.clientHeight >= s.scrollHeight - 2 : s.scrollTop <= 0;
