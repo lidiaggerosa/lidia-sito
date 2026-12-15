@@ -8,10 +8,7 @@ online: 2026-12-16
 stato: 15/12/2026 stessa landing di /lp/anteprima-studi/ (registro «voi»), copy approvato in chat. Solo anteprima, niente prova. Sostituisce la versione del 14/12 (waiting list, registro «tu», schermata Ricerca legale)
 ---
 
-Link fissi in alto, accanto al marchio (in copertina in alto a sinistra), 15/12/2026:
-- «Accedi all’anteprima →» (mobile «Anteprima») → #prova, su tutte le schermate tranne l'ultima
-- «Attivate un Modulo in prova →» (mobile «Provate un Modulo») → /lp/anteprima-studi/#prova, su tutte le schermate
-Su mobile, con i due link, l'indice dei tre layer in alto a destra è nascosto.
+Su ogni schermata tranne l'ultima: link fisso «Accedi all’anteprima →» accanto al marchio (in copertina in alto a sinistra) → #prova (15/12/2026). Nessuna CTA verso la prova.
 
 ## Copertina
 Logo Lidia enorme in basso, tagliato dal bordo, sfumato da destra (blu) a sinistra (chiaro) su tutta la parola. Titolo e bottone in alto a sinistra.
