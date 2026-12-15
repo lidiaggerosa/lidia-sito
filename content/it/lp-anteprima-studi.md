@@ -8,6 +8,8 @@ online: 2026-12-16
 stato: 15/12/2026 prende il posto della prima versione (archiviata in lavori/lp-anteprima-studi-v1.*) e dell'indirizzo provvisorio /lp/anteprima-studi-v2/. Dal prototipo approvato in chat il 09/12/2026 (rev. 19:00). Una schermata alla volta, passaggio a sipario. Niente titoletti sopra i titoli
 ---
 
+Su ogni schermata tranne l'ultima: link fisso «Richiedi la prova →» accanto al marchio (in copertina in alto a sinistra) → #prova (15/12/2026).
+
 ## Copertina
 Logo Lidia enorme in basso, tagliato dal bordo, sfumato da destra (blu) a sinistra (chiaro) su tutta la parola. Titolo e bottone in alto a sinistra.
 H1: La nuova Lidia sta arrivando.

@@ -239,3 +239,14 @@ body.admin-bar .lidia-ap2 .ap2-marchio,body.admin-bar .lidia-ap2 .ap2-mini{margi
 .lidia-ap2 .ap2-legale{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:12px;color:#A8AFE0;padding:0 20px}
 .lidia-ap2 .ap2-legale a{color:inherit;text-decoration:underline}
 @media(max-width:700px){.lidia-ap2 .ap2-legale{position:static;margin-top:10px}}
+
+/* 15/12/2026: link fisso al modulo su ogni schermata tranne l'ultima (accanto al marchio; in copertina al suo posto). */
+.ap2-alform{position:fixed;top:24px;left:calc(max(4vw,18px) + 96px);z-index:10;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid currentColor;border-radius:999px;font:600 14px/1 var(--wp--preset--font-family--testo);color:var(--chiaro);text-decoration:none;transition:left .6s,color .6s,background .3s,opacity .4s}
+.ap2-alform:hover,.ap2-alform:focus-visible{background:rgba(255,255,255,.12)}
+.lidia-ap2.chiaro-on .ap2-alform{color:var(--ink)}
+.lidia-ap2.chiaro-on .ap2-alform:hover{background:rgba(0,0,0,.05)}
+.lidia-ap2.cover .ap2-alform{left:max(4vw,18px)}
+.lidia-ap2.fine .ap2-alform{opacity:0;pointer-events:none}
+.lidia-ap2:not(.ap2-pronto) .ap2-alform{display:none}
+body.admin-bar .lidia-ap2 .ap2-alform{margin-top:32px}
+@media(max-width:700px){.ap2-alform{top:16px;left:calc(max(4vw,18px) + 78px);font-size:13px;padding:6px 12px}.ap2-mini .ap2-nome{display:none}}
