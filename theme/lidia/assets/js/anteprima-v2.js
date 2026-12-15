@@ -103,6 +103,7 @@
 		cur = n;
 
 		radice.classList.toggle( 'cover', n === 0 );
+		radice.classList.toggle( 'fine', n === S.length - 1 );
 		radice.classList.toggle( 'chiaro-on', dopo.classList.contains( 'ap2-chiaro' ) );
 		pallini.forEach( function ( p, i ) {
 			if ( i === n ) {

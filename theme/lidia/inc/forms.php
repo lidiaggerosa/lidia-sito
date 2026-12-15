@@ -875,7 +875,7 @@ function lidia_modulo_form( $tipo, $istanza, $posizione = '', $dati = array(), $
 		$prova       = __( 'Iscriviti al webinar', 'lidia' );
 		$commerciale = '';
 	} elseif ( $clienti ) {
-		$prova       = __( 'Entra in waiting list', 'lidia' );
+		$prova       = __( 'Accedi all’anteprima', 'lidia' ); // 15/12/2026, prima «Entra in waiting list».
 		$commerciale = '';
 	} elseif ( $anteprima ) {
 		$prova       = __( 'Richiedi la prova', 'lidia' );
@@ -954,8 +954,9 @@ function lidia_modulo_conferma( $esito ) {
 	// 09/12/2026: waiting list /lp/anteprima-clienti/, testo approvato da Gianluca. Link e invito in
 	// calendario li manda il workflow di Delera della pipeline dedicata.
 	if ( isset( $esito['intento'] ) && 'anteprima-clienti' === $esito['intento'] ) {
-		$html .= '<h3>' . esc_html__( 'Grazie, sei in waiting list.', 'lidia' ) . '</h3>';
-		$html .= '<p>' . esc_html__( 'Riceverai via email il link e l’invito in calendario per partecipare all’anteprima.', 'lidia' ) . '</p>';
+		// 15/12/2026: stessa landing di anteprima-studi, registro «voi».
+		$html .= '<h3>' . esc_html__( 'Grazie.', 'lidia' ) . '</h3>';
+		$html .= '<p>' . esc_html__( 'Vi mandiamo via email l’invito all’anteprima.', 'lidia' ) . '</p>';
 
 		return $html . '</div>';
 	}
