@@ -68,9 +68,8 @@ Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non
 
 ## Da qui alla nuova Lidia (foto: portatile, contatto-1280)
 1. Adesso — Lasciateci i dati — Vi riserviamo un posto all’anteprima.
-2. Dopo le feste — Vi invitiamo — Vi comunichiamo la data e vi mandiamo l’invito.
-3. All’anteprima — Vedete tutto — Vi mostriamo i nuovi Moduli e la nuova Lidia.
-4. Al passaggio — Siete pronti — Siete già operativi con la nuova Lidia.
+2. All’anteprima — Vedete tutto — Vi mostriamo i nuovi Moduli e la nuova Lidia.
+3. Al passaggio — Siete pronti — Siete già operativi con la nuova Lidia.
 
 ## Andiamo avanti insieme. (foto: corridoio vetrato, percorso-1920; ancora #prova)
 Testo a sinistra, modulo a destra.

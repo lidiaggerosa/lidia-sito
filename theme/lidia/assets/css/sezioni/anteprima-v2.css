@@ -257,3 +257,5 @@ body.admin-bar .lidia-ap2 .ap2-marchio,body.admin-bar .lidia-ap2 .ap2-mini{margi
 .lidia-ap2:not(.ap2-pronto) .ap2-alforms{display:none}
 body.admin-bar .lidia-ap2 .ap2-alforms{margin-top:32px}
 @media(max-width:700px){.ap2-alforms{top:16px;left:calc(max(4vw,18px) + 74px);gap:6px}.ap2-alform{font-size:13px;padding:6px 11px}.ap2-alforms:has(.ap2-alprova) .ap2-lungo{display:none}.ap2-alforms:has(.ap2-alprova) .ap2-corto{display:inline}.ap2-mini .ap2-nome{display:none}.lidia-ap2:has(.ap2-alprova) .ap2-mini{display:none}}
+/* 15/12/2026: percorso a tre passaggi (landing clienti). */
+@media(min-width:801px){.ap2-linea3{grid-template-columns:repeat(3,minmax(0,1fr))}}
