@@ -8,6 +8,10 @@ Tipo: `page`, `landing`, `webinar`, `tema`, `yoast`. File: blocchi in `pagine/`.
 
 | Data | Tipo | Voce | File | Nota |
 |---|---|---|---|---|
+| 15/12/2026 | tema | `assets/images/loghi-ai/copilot.png` | - | solo produzione |
+| 15/12/2026 | tema | `inc/delera.php` | - | solo produzione |
+| 15/12/2026 | tema | `inc/forms.php` | - | solo produzione |
+| 15/12/2026 | landing | `anteprima-studi` | `lp-anteprima-studi.html` | solo produzione |
 | 10/12/2026 | tema | `assets/js/anteprima-v2.js` | - | solo produzione |
 | 10/12/2026 | tema | `assets/css/sezioni/anteprima-v2.css` | - | solo produzione |
 | 10/12/2026 | landing | `anteprima-clienti` | `lp-anteprima-clienti.html` | solo produzione |

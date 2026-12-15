@@ -122,6 +122,15 @@ define( 'LIDIA_WHITEPAPER_MAIL_DELERA',    false ); // true solo se l'automazion
 
 Su staging i due webhook puntano a un flusso **di prova** in Delera, non a quello vero.
 
+**Nuova Lidia (15/12/2026).** Gli intenti `anteprima` (/lp/anteprima-studi/; il vecchio «Richiamatemi» non è più in pagina) e `anteprima-clienti` (/lp/anteprima-clienti/) vanno al webhook dedicato,
+pipeline «Nuova Lidia» in Delera. Il flusso si divide su `form_origine`:
+
+```php
+define( 'LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA', 'https://…' );
+```
+
+Finché la costante non c'è, questi invii passano dal webhook della prova.
+
 ### Payload
 
 ```json

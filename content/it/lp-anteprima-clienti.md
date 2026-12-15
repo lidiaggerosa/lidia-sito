@@ -36,7 +36,7 @@ Più completa, più precisa: per quando ti serve un vero e proprio parere.
 ## Connettore MCP
 H2: Lidia, ovunque lavori.
 Da Claude, ChatGPT o Copilot richiami gli agenti di Lidia, con le sue fonti.
-Loghi: Claude, ChatGPT, Copilot (segnaposto)
+Loghi: Claude, ChatGPT, Copilot
 
 ## Sarai tra i primi. (foto portatile, contatto-1280)
 1. Adesso — Entra in waiting list — Ti teniamo un posto all’anteprima.

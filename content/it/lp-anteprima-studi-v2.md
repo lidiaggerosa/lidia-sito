@@ -35,7 +35,7 @@ Sotto la barra: Skill attiva — Analisi · Ricerca · Diffida · modello dello 
 ## Connettore MCP
 H2: Gli agenti di Lidia, dentro le AI che già usate.
 Da Claude, ChatGPT o Copilot richiamate gli agenti di Lidia: cercano, analizzano e redigono per voi, con le fonti di Lidia.
-Loghi con nome: Claude, ChatGPT, Copilot (logo Copilot mancante: segnaposto). Nessun esempio di chat.
+Loghi con nome: Claude, ChatGPT, Copilot. Nessun esempio di chat.
 
 ## Moduli verticali (tutto centrato)
 H2: Dal faldone al deposito.
@@ -68,10 +68,12 @@ Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non
 4. Inizio febbraio — Siete pronti — Al passaggio siete già operativi.
 
 ## Andiamo avanti insieme. (foto: corridoio vetrato, percorso-1920; ancora #prova)
-Niente da compilare: scegliete come preferite.
-- Vi richiamiamo noi — Un clic e vi chiamiamo per scegliere il Modulo e preparare la prova. [Richiamatemi] → «Fatto. Vi chiamiamo a breve.»
-- Rispondete alla mail — Scriveteci direttamente nella mail che vi abbiamo mandato.
-- Chiamateci — +39 010 000 0000 (numero fittizio) · Emanuela Semino
+Testo a sinistra, modulo a destra (dal 15/12/2026 al posto di «Richiamatemi»).
+Lasciateci i vostri dati: vi richiamiamo noi per scegliere il Modulo e preparare la prova.
+Preferite parlarne subito? +39 334 669 3395 · Emanuela Semino
+Modulo `lidia/modulo` tipo prova, intento `anteprima`: Nome, Cognome, Studio, Telefono, consenso privacy. Bottone: Richiedi la prova
+Conferma: Grazie. Vi contattiamo a breve per attivare la prova.
+Delera: webhook «Nuova Lidia» (LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA), form_origine «Anteprima nuova Lidia».
 In fondo: note legali (testata e piede delle landing nascosti su questa pagina).
 
 ---
@@ -79,4 +81,4 @@ In fondo: note legali (testata e piede delle landing nascosti su questa pagina).
 ## Note per la build
 - Una schermata alla volta (.ap2-s): bottone, rotella, frecce, swipe, pallini. Su mobile la schermata più alta dello schermo prima scorre. Senza JS torna una pagina normale.
 - File: `pagine/lp-anteprima-studi-v2.html` (un blocco HTML), `theme/lidia/assets/css/sezioni/anteprima-v2.css`, `theme/lidia/assets/js/anteprima-v2.js`, `inc/enqueue.php` (classe `lidia-ap2`).
-- «Richiamatemi»: stessa rotta di /lp/anteprima-studi/ (inc/anteprima.php), evento lidia_lead intento anteprima posizione richiamami.
+- Struttura: gruppo `lidia-ap2` con un blocco HTML per le schermate e un gruppo `section` (#prova) con il modulo.
