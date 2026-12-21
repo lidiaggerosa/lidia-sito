@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 21/12/2026 17:05 | produzione | Pubblicazione | `pagine/lp-anteprima-clienti.html`, `theme/lidia/inc/forms.php` | `~/backup-pagine/produzione-20261221-170508` |
 | 21/12/2026 17:00 | produzione | Pubblicazione | `pagine/lp-anteprima-clienti.html` | `~/backup-pagine/produzione-20261221-170009` |
 | 21/12/2026 16:59 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html` | `~/backup-pagine/produzione-20261221-165914` |
 | 15/12/2026 18:38 | produzione | Pubblicazione | `theme/lidia/assets/images/anteprima/hero-1920.webp`, `theme/lidia/assets/images/anteprima/contatto-1280.webp`, `theme/lidia/assets/images/anteprima/percorso-1920.webp` | `~/backup-pagine/produzione-20261215-183824` |
