@@ -136,7 +136,7 @@
 	color: var(--wp--preset--color--notte);
 }
 
-/* ---------- 2. il momento: la frase in grande, due parole evidenziate ---------- */
+/* ---------- 2. il momento: frase chiara e leggera, le parole chiave in corsivo pieno ---------- */
 
 .lidia-fp-momento {
 	background-color: var(--wp--preset--color--superficie);
@@ -153,16 +153,15 @@
 	font-family: var(--wp--preset--font-family--display);
 	font-size: clamp(28px, 3.6vw, 48px);
 	line-height: 1.22;
-	color: var(--wp--preset--color--inchiostro);
+	font-weight: 300;
+	color: #B4B8D6;
 	text-wrap: balance;
 }
 
-.lidia-fp-evidenzia {
-	padding: 0 0.12em;
-	background: linear-gradient(180deg, transparent 58%, rgba(48, 58, 153, 0.22) 58%);
-	color: var(--wp--preset--color--azione);
-	-webkit-box-decoration-break: clone;
-	box-decoration-break: clone;
+.lidia-fp-momento p strong {
+	font-style: italic;
+	font-weight: 600;
+	color: var(--wp--preset--color--inchiostro);
 }
 
 /* ---------- 3. tre passi ---------- */
