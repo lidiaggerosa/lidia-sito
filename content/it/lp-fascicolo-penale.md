@@ -55,7 +55,7 @@ Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano
 
 **CTA:** Prenota una demo → `#prova`
 
-## Perché puoi fidarti (foto dei libri)
+## Perché puoi fidarti (fondo chiaro, senza foto)
 
 Lidia organizza, l’avvocato decide.
 
@@ -66,6 +66,6 @@ Lidia organizza, l’avvocato decide.
 - Ogni output passa da un secondo verificatore indipendente.
 - Le conversazioni con i difensori vengono segnalate e non analizzate.
 
-## Vuoi vederlo all’opera su un caso reale? (foto dell'ufficio, con modulo)
+## Vuoi vederlo all’opera su un caso reale? (foto della donna al portatile, con modulo)
 
 Ti bastano 30 minuti.
