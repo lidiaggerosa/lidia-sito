@@ -1,24 +1,24 @@
 ---
-title: "Dal faldone a un fascicolo ordinato, indicizzato e pronto da interrogare."
+title: "Lavora sul fascicolo penale come non hai mai fatto."
 slug: lp/fascicolo-penale
 tipo: landing
 robots: noindex, nofollow
 uso: lancio del Modulo Penale di Lidia; richiesta demo
 modulo: lidia/modulo, intento commerciale (solito flusso Delera; tag da `origine` contiene `fascicolo-penale`)
-css: theme/lidia/assets/css/sezioni/fascicolo-penale.css (classi `lidia-fp-*`)
-foto: segnaposto in theme/lidia/assets/images/fascicolo-penale/ (hero, garanzie, cta .webp)
-approvato: 2026-12-21 (v2)
+css: theme/lidia/assets/css/sezioni/fascicolo-penale.css · js: assets/js/fascicolo-penale.js (schede delle fasi)
+foto: theme/lidia/assets/images/fascicolo-penale/ (hero, hero-mobile, momento, garanzie, cta)
+approvato: 2026-12-21 (v3)
 ---
 
-# Dal faldone a un fascicolo ordinato, indicizzato e pronto da interrogare.
+# Lavora sul fascicolo penale come non hai mai fatto.
 
-Da centinaia di PDF in disordine a un fascicolo che puoi interrogare, con ogni risposta legata ad atto, pagina e frase.
+Lidia lo mette in ordine, lo indicizza e lo rende interrogabile. Ogni risposta con atto, pagina e frase.
 
 **CTA:** Prenota una demo di 30 minuti → `#prova`
 
-*(Hero su foto con velo notte; a destra il fascicolo disegnato, solo decorativo.)*
+*(Foto a tutto fondo: avvocato con i documenti.)*
 
-## Il momento (fascia blu)
+## Il momento (foto dei faldoni, velo indaco)
 
 Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano. In tutti e due i casi hai centinaia di atti in un ordine poco affidabile e una scadenza che non aspetta.
 
@@ -28,7 +28,7 @@ Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano
 - **02 Indicizza** — Persone, enti, utenze, targhe e soprannomi in un’anagrafica unica. Date del fatto, dell’atto e del deposito sempre distinte.
 - **03 Interroga** — Fai domande su tutto il fascicolo o su pochi atti. Ogni risposta rimanda ad atto, pagina e frase.
 
-## Le funzioni, fase per fase
+## Le funzioni, fase per fase (a schede)
 
 ### Misure cautelari
 - **Triage cautelare** — Il materiale per riesame, appello, interrogatorio o revoca, pronto subito dopo l’indicizzazione.
@@ -47,7 +47,7 @@ Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano
 - **Flussi di denaro** — Chi ha pagato chi, quanto, quando e come.
 - **Grafo delle relazioni** — Chi è collegato a chi e su quale fonte si regge ogni collegamento.
 
-### Appello e grado successivo
+### Appello
 - **Termini, prescrizione e procedibilità** — Dati capo per capo, con le norme nel testo vigente all’epoca.
 - **Atti richiamati e assenti** — Gli atti citati o richiesti per legge che non sono nel fascicolo.
 - **Ipotesi difensive** — Questioni giuridiche con norma, elementi a favore e contro, obiezioni e termini.
@@ -55,19 +55,17 @@ Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano
 
 **CTA:** Prenota una demo → `#prova`
 
-## Perché puoi fidarti (su foto)
+## Perché puoi fidarti (foto dei libri)
 
-- Fonte su ogni affermazione: atto, pagina e frase.
-- Citazioni che non cambiano mai.
-- Fatti separati dalle interpretazioni dell’accusa.
+Lidia organizza, l’avvocato decide.
+
+- Ogni affermazione cita la fonte: atto, pagina e frase.
+- Le citazioni non cambiano mai.
+- Fatti e interpretazioni dell’accusa sono tenuti distinti.
 - Nessuna giurisprudenza citata a memoria.
-- Verificatore indipendente su ogni output.
-- Conversazioni con i difensori segnalate, non analizzate.
+- Ogni output passa da un secondo verificatore indipendente.
+- Le conversazioni con i difensori vengono segnalate e non analizzate.
 
-**Lidia organizza, l’avvocato decide.**
-
-## Vuoi vederlo all’opera su un caso reale? (su foto, con modulo)
+## Vuoi vederlo all’opera su un caso reale? (foto dell'ufficio, con modulo)
 
 Ti bastano 30 minuti.
-
-*(Modulo `lidia/modulo` tipo prova, intento commerciale, ancora `#prova`.)*
