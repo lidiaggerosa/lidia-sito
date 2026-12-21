@@ -136,35 +136,43 @@
 	color: var(--wp--preset--color--notte);
 }
 
-/* ---------- 2. il momento ---------- */
+/* ---------- 2. il momento: la frase in grande, due parole evidenziate ---------- */
 
 .lidia-fp-momento {
-	background-image: url("../../images/fascicolo-penale/momento.webp");
-}
-
-.lidia-fp-momento::before {
-	background: linear-gradient(180deg, rgba(26, 33, 88, 0.88), rgba(26, 33, 88, 0.88));
+	background-color: var(--wp--preset--color--superficie);
 }
 
 .lidia-fp-momento.lidia-sezione {
-	padding-block: 92px;
+	padding-block: 120px;
 }
 
 .lidia-fp-momento p {
 	margin: 0 auto !important;
-	max-width: 44ch;
+	max-width: 40ch;
 	text-align: center;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: clamp(22px, 2.4vw, 30px);
-	line-height: 1.4;
-	color: #fff !important;
+	font-size: clamp(28px, 3.6vw, 48px);
+	line-height: 1.22;
+	color: var(--wp--preset--color--inchiostro);
 	text-wrap: balance;
+}
+
+.lidia-fp-evidenzia {
+	padding: 0 0.12em;
+	background: linear-gradient(180deg, transparent 58%, rgba(48, 58, 153, 0.22) 58%);
+	color: var(--wp--preset--color--azione);
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
 }
 
 /* ---------- 3. tre passi ---------- */
 
 .lidia-fp-passi {
-	background-color: var(--wp--preset--color--base);
+	background-color: var(--wp--preset--color--alterno);
+}
+
+.lidia-fp-passi h2 {
+	max-width: 26ch;
 }
 
 .lidia-fp-passi-griglia {
@@ -222,7 +230,7 @@
 /* ---------- 4. funzioni: una fase alla volta ---------- */
 
 .lidia-fp-funzioni {
-	background-color: var(--wp--preset--color--alterno);
+	background-image: url("../../images/fascicolo-penale/momento.webp");
 }
 
 /* Le schede (create dallo script). */
@@ -238,6 +246,7 @@
 	border-radius: var(--lidia-raggio-pillola);
 	background: var(--wp--preset--color--superficie);
 	border: var(--lidia-filetto) solid var(--wp--preset--color--filetto);
+	box-shadow: 0 14px 34px rgba(7, 10, 38, 0.3);
 }
 
 .lidia-fp-scheda {
@@ -322,10 +331,9 @@
 
 .lidia-fp-carte {
 	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 18px;
-	max-width: 920px;
-	margin-inline: auto;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-auto-rows: 1fr;
+	gap: 16px;
 }
 
 .lidia-fp-carte > *,
@@ -336,13 +344,14 @@
 /* Una fase con una sola funzione: la card sta al centro. */
 .lidia-fp-carte > .lidia-fp-carta:only-child {
 	grid-column: 1 / -1;
-	max-width: 560px;
+	max-width: 360px;
 	width: 100%;
 	justify-self: center;
 }
 
 .lidia-fp-carta {
-	padding: 28px 30px 30px;
+	padding: 22px 22px 24px;
+	text-align: left;
 	border-radius: var(--lidia-raggio-scheda);
 	background: var(--wp--preset--color--superficie);
 	border: var(--lidia-filetto) solid var(--wp--preset--color--filetto);
@@ -354,13 +363,19 @@
 	box-shadow: 0 18px 36px rgba(15, 19, 58, 0.1);
 }
 
+.lidia-fp-carta,
 .lidia-fp-carta h4 {
-	font-size: var(--wp--preset--font-size--scheda);
-	margin-bottom: 10px !important;
+	color: var(--wp--preset--color--inchiostro);
+}
+
+.lidia-fp-carta h4 {
+	font-size: var(--wp--preset--font-size--voce);
+	margin-bottom: 8px !important;
 }
 
 .lidia-fp-carta p {
-	line-height: 1.6;
+	font-size: var(--wp--preset--font-size--riscontro);
+	line-height: 1.55;
 	color: var(--lidia-secondario);
 }
 
@@ -378,6 +393,7 @@
 .lidia-fp-garanzie-griglia {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-auto-rows: 1fr;
 	gap: 18px;
 }
 
@@ -397,13 +413,18 @@
 	color: #fff !important;
 	font-weight: 500;
 	line-height: 1.5;
+	text-align: left;
+	display: flex;
+	align-items: center;
+	min-height: 104px;
 }
 
 .lidia-fp-garanzia::before {
 	content: "";
 	position: absolute;
 	left: 24px;
-	top: 25px;
+	top: 50%;
+	margin-top: -13px;
 	width: 26px;
 	height: 26px;
 	border-radius: 50%;
@@ -436,12 +457,14 @@
 }
 
 .lidia-fp-cta .lidia-form-box {
+	padding: 36px 34px;
 	box-shadow: 0 30px 60px rgba(7, 10, 38, 0.45);
 }
 
 /* ---------- responsive ---------- */
 
 @media (max-width: 960px) {
+	.lidia-fp-carte,
 	.lidia-fp-passi-griglia,
 	.lidia-fp-garanzie-griglia {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -455,6 +478,10 @@
 @media (max-width: 720px) {
 	.lidia-fp.lidia-sezione {
 		padding-block: 64px;
+	}
+
+	.lidia-fp-momento.lidia-sezione {
+		padding-block: 72px;
 	}
 
 	.lidia-fp-hero {
@@ -498,6 +525,15 @@
 
 	.lidia-fp-cta h2 {
 		font-size: var(--wp--preset--font-size--sezione);
+	}
+
+	.lidia-fp-cta .lidia-form-box {
+		padding: 24px 20px;
+	}
+
+	.lidia-fp-carte,
+	.lidia-fp-garanzie-griglia {
+		grid-auto-rows: auto;
 	}
 }
 

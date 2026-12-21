@@ -20,7 +20,6 @@
 		var schede = fasi.map(function (fase, i) {
 			var titolo = fase.querySelector('h3');
 			var nome = titolo ? titolo.textContent.trim() : 'Fase ' + (i + 1);
-			var quante = fase.querySelectorAll('.lidia-fp-carta').length;
 			var idScheda = 'lidia-fp-scheda-' + i;
 			var idPannello = 'lidia-fp-pannello-' + i;
 
@@ -31,10 +30,6 @@
 			b.setAttribute('role', 'tab');
 			b.setAttribute('aria-controls', idPannello);
 			b.appendChild(document.createTextNode(nome));
-			var conta = document.createElement('span');
-			conta.className = 'lidia-fp-scheda-conta';
-			conta.textContent = String(quante);
-			b.appendChild(conta);
 
 			fase.id = idPannello;
 			fase.setAttribute('role', 'tabpanel');
