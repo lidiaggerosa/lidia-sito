@@ -54,6 +54,8 @@ function lidia_sezioni() {
 		'lidia-webinar'    => 'assets/css/sezioni/webinar.css',
 		'lidia-anteprima'  => 'assets/css/sezioni/anteprima.css',
 		'lidia-ap2'        => 'assets/css/sezioni/anteprima-v2.css',
+		// 21/12/2026: /lp/fascicolo-penale/ (Modulo Penale).
+		'lidia-fp'         => 'assets/css/sezioni/fascicolo-penale.css',
 		'wp:lidia/modulo'  => 'assets/css/sezioni/modulo.css',
 	);
 }
@@ -352,6 +354,7 @@ function lidia_editor_styles() {
 			'assets/css/sezioni/funzione.css',
 			'assets/css/sezioni/mcp.css',
 			'assets/css/sezioni/ingresso.css',
+			'assets/css/sezioni/fascicolo-penale.css',
 			'assets/css/components/coppia.css',
 			'assets/css/components/fatto-isolato.css',
 			'assets/css/components/demo.css',

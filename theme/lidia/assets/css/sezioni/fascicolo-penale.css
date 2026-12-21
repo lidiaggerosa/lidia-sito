@@ -1,0 +1,462 @@
+/*
+ * Landing /lp/fascicolo-penale/ (21/12/2026) — Modulo Penale di Lidia.
+ * Sezioni con prefisso `lidia-fp`: card, sfondi fotografici, nessuno stacco fra le fasce.
+ * Le foto sono segnaposto in assets/images/fascicolo-penale/ (hero, garanzie, cta):
+ * si sostituiscono con file dallo stesso nome.
+ */
+
+/* ---------- comune ---------- */
+
+/* Fra le fasce non passa aria: vince sul blockGap del contenuto. */
+.lidia-fp.lidia-sezione {
+	margin-block: 0 !important;
+	border-top: 0;
+	padding-block: 96px;
+}
+
+.lidia-fp h2 {
+	margin: 0 0 16px;
+	max-width: 22ch;
+	text-wrap: balance;
+}
+
+.lidia-fp .lidia-fp-sommario {
+	margin: 0 0 48px;
+	max-width: var(--lidia-misura);
+	color: var(--lidia-secondario);
+	font-size: var(--wp--preset--font-size--voce);
+	line-height: 1.55;
+}
+
+.lidia-fp .lidia-fp-testa > * {
+	margin-block: 0;
+}
+
+.lidia-fp .lidia-fp-testa {
+	margin-bottom: 48px;
+}
+
+/* Le fasce con foto: velo notte sopra l'immagine, l'immagine sopra il colore. */
+.lidia-fp-foto {
+	position: relative;
+	overflow: hidden;
+	background-color: var(--wp--preset--color--notte);
+	background-size: cover;
+	background-position: center;
+}
+
+.lidia-fp-foto > * {
+	position: relative;
+	z-index: 1;
+}
+
+.lidia-fp-foto::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+	background:
+		radial-gradient(120% 80% at 15% 0%, rgba(48, 58, 153, 0.55), transparent 60%),
+		linear-gradient(180deg, rgba(7, 10, 38, 0.78) 0%, rgba(15, 19, 58, 0.9) 100%);
+}
+
+/* ---------- 1. hero ---------- */
+
+.lidia-fp-hero {
+	background-image: url("../../images/fascicolo-penale/hero.webp");
+	min-height: min(88vh, 820px);
+	display: flex;
+	align-items: center;
+	color: var(--wp--preset--color--chiaro);
+}
+
+.lidia-fp-hero.lidia-sezione {
+	padding-block: 120px 110px;
+}
+
+.lidia-fp-hero > .wp-block-group__inner-container,
+.lidia-fp-hero > .lidia-fp-hero-griglia {
+	width: 100%;
+}
+
+.lidia-fp-hero-griglia {
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+	gap: 56px 72px;
+	align-items: center;
+}
+
+.lidia-fp-hero-griglia > * {
+	margin-block: 0 !important;
+}
+
+.lidia-fp-hero h1 {
+	margin: 0 0 24px;
+	max-width: 18ch;
+	color: var(--wp--preset--color--chiaro);
+	text-wrap: balance;
+}
+
+.lidia-fp-hero .lidia-fp-sommario {
+	color: var(--wp--preset--color--chiaro-secondario);
+	margin-bottom: 36px;
+}
+
+.lidia-fp-hero .wp-element-button {
+	background-color: var(--wp--preset--color--superficie);
+	color: var(--wp--preset--color--notte);
+	box-shadow: 0 14px 34px rgba(7, 10, 38, 0.35);
+}
+
+.lidia-fp-hero .wp-element-button:hover {
+	background-color: var(--wp--preset--color--chiaro);
+	color: var(--wp--preset--color--notte);
+}
+
+/* Il fascicolo disegnato: tre atti sovrapposti, una riga evidenziata con la sua fonte. */
+.lidia-fp-fascicolo {
+	position: relative;
+	aspect-ratio: 4 / 4.2;
+	max-width: 420px;
+	margin-inline: auto;
+}
+
+.lidia-fp-atto {
+	position: absolute;
+	inset: 6% 10% 10% 6%;
+	border-radius: var(--lidia-raggio-box);
+	background: #fff;
+	box-shadow: 0 30px 60px rgba(7, 10, 38, 0.45);
+	padding: 28px 26px;
+	display: flex;
+	flex-direction: column;
+	gap: 11px;
+	transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+
+.lidia-fp-atto:nth-child(1) {
+	transform: rotate(-7deg) translate(-6%, 4%);
+	background: #D8DBF1;
+}
+
+.lidia-fp-atto:nth-child(2) {
+	transform: rotate(-2.5deg) translate(-2%, 2%);
+	background: #EDEFF9;
+}
+
+.lidia-fp-atto:nth-child(3) {
+	transform: rotate(3deg) translate(4%, -2%);
+}
+
+.lidia-fp-fascicolo:hover .lidia-fp-atto:nth-child(1) { transform: rotate(-10deg) translate(-12%, 6%); }
+.lidia-fp-fascicolo:hover .lidia-fp-atto:nth-child(2) { transform: rotate(-4deg) translate(-5%, 3%); }
+.lidia-fp-fascicolo:hover .lidia-fp-atto:nth-child(3) { transform: rotate(4deg) translate(7%, -4%); }
+
+.lidia-fp-riga {
+	display: block;
+	height: 9px;
+	border-radius: 5px;
+	background: #E3E5F3;
+}
+
+.lidia-fp-riga.corta { width: 55%; }
+.lidia-fp-riga.media { width: 78%; }
+.lidia-fp-riga.titolo { width: 45%; height: 13px; background: #C9CDEA; margin-bottom: 6px; }
+
+.lidia-fp-riga.evidenza {
+	background: rgba(48, 58, 153, 0.22);
+	box-shadow: inset 3px 0 0 var(--wp--preset--color--azione);
+}
+
+.lidia-fp-fonte {
+	align-self: flex-start;
+	margin-top: 4px;
+	padding: 6px 11px;
+	border-radius: var(--lidia-raggio-pillola);
+	background: var(--wp--preset--color--azione);
+	color: #fff;
+	font-size: var(--wp--preset--font-size--minuto);
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+
+/* ---------- 2. il momento ---------- */
+
+.lidia-fp-momento {
+	background-color: var(--wp--preset--color--azione);
+	color: #fff;
+}
+
+.lidia-fp-momento.lidia-sezione {
+	padding-block: 72px;
+}
+
+.lidia-fp-momento p {
+	margin: 0 auto;
+	max-width: 46ch;
+	text-align: center;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: clamp(21px, 2.3vw, 28px);
+	line-height: 1.4;
+	color: #fff;
+	text-wrap: balance;
+}
+
+/* ---------- 3. tre passi ---------- */
+
+.lidia-fp-passi {
+	background-color: var(--wp--preset--color--base);
+}
+
+.lidia-fp-passi-griglia {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 24px;
+}
+
+.lidia-fp-passi-griglia > *,
+.lidia-fp-passo > * {
+	margin-block: 0 !important;
+}
+
+.lidia-fp-passo {
+	position: relative;
+	padding: 36px 30px 34px;
+	border-radius: var(--lidia-raggio-box);
+	background: var(--wp--preset--color--superficie);
+	border: var(--lidia-filetto) solid var(--wp--preset--color--filetto);
+	box-shadow: 0 1px 2px rgba(15, 19, 58, 0.04);
+	overflow: hidden;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lidia-fp-passo:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 22px 44px rgba(15, 19, 58, 0.12);
+}
+
+.lidia-fp-passo::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	height: 4px;
+	background: linear-gradient(90deg, var(--wp--preset--color--azione), var(--wp--preset--color--accento-scuro));
+}
+
+.lidia-fp-passo .lidia-fp-numero {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--cifra);
+	line-height: 1;
+	color: var(--wp--preset--color--azione);
+	margin-bottom: 18px !important;
+}
+
+.lidia-fp-passo h3 {
+	font-size: var(--wp--preset--font-size--sezione);
+	margin-bottom: 12px !important;
+}
+
+.lidia-fp-passo p:not(.lidia-fp-numero) {
+	color: var(--lidia-secondario);
+	line-height: 1.6;
+}
+
+/* ---------- 4. funzioni per fase ---------- */
+
+.lidia-fp-funzioni {
+	background-color: var(--wp--preset--color--alterno);
+}
+
+.lidia-fp-fase {
+	margin-top: 44px !important;
+}
+
+.lidia-fp-fase > * {
+	margin-block: 0 !important;
+}
+
+.lidia-fp-fase h3 {
+	display: inline-block;
+	margin-bottom: 18px !important;
+	padding: 7px 15px;
+	border-radius: var(--lidia-raggio-pillola);
+	background: var(--wp--preset--color--notte);
+	color: var(--wp--preset--color--chiaro);
+	font-family: var(--wp--preset--font-family--testo);
+	font-size: var(--wp--preset--font-size--minuto);
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.lidia-fp-carte {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.lidia-fp-carte > *,
+.lidia-fp-carta > * {
+	margin-block: 0 !important;
+}
+
+.lidia-fp-carta {
+	padding: 24px 24px 26px;
+	border-radius: var(--lidia-raggio-scheda);
+	background: var(--wp--preset--color--superficie);
+	border: var(--lidia-filetto) solid var(--wp--preset--color--filetto);
+	border-left: 3px solid var(--wp--preset--color--azione);
+	transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.lidia-fp-carta:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 18px 36px rgba(15, 19, 58, 0.1);
+	border-left-color: var(--wp--preset--color--notte);
+}
+
+.lidia-fp-carta h4 {
+	font-size: var(--wp--preset--font-size--scheda);
+	margin-bottom: 8px !important;
+}
+
+.lidia-fp-carta p {
+	font-size: var(--wp--preset--font-size--riscontro);
+	line-height: 1.55;
+	color: var(--lidia-secondario);
+}
+
+.lidia-fp-funzioni .wp-block-buttons {
+	margin-top: 48px !important;
+	justify-content: center;
+}
+
+/* ---------- 5. garanzie ---------- */
+
+.lidia-fp-garanzie {
+	background-image: url("../../images/fascicolo-penale/garanzie.webp");
+	color: var(--wp--preset--color--chiaro);
+}
+
+.lidia-fp-garanzie h2 {
+	color: var(--wp--preset--color--chiaro);
+}
+
+.lidia-fp-garanzie-griglia {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.lidia-fp-garanzie-griglia > * {
+	margin-block: 0 !important;
+}
+
+.lidia-fp-garanzia {
+	position: relative;
+	padding: 24px 24px 24px 64px;
+	border-radius: var(--lidia-raggio-scheda);
+	background: rgba(255, 255, 255, 0.07);
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	-webkit-backdrop-filter: blur(8px);
+	backdrop-filter: blur(8px);
+	color: var(--wp--preset--color--chiaro) !important;
+	font-weight: 500;
+	line-height: 1.5;
+}
+
+.lidia-fp-garanzia::before {
+	content: "";
+	position: absolute;
+	left: 22px;
+	top: 22px;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: var(--wp--preset--color--accento-scuro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F133A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+
+.lidia-fp-garanzie .lidia-fp-chiusura {
+	margin: 52px 0 0 !important;
+	text-align: center;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--sezione);
+	line-height: 1.2;
+	color: #fff !important;
+}
+
+/* ---------- 6. CTA e modulo ---------- */
+
+.lidia-fp-cta {
+	background-image: url("../../images/fascicolo-penale/cta.webp");
+}
+
+.lidia-fp-cta.lidia-form {
+	padding-block: 104px;
+}
+
+.lidia-fp-cta h2 {
+	font-size: var(--wp--preset--font-size--pagina);
+	max-width: 14ch;
+}
+
+.lidia-fp-cta .lidia-form-box {
+	box-shadow: 0 30px 60px rgba(7, 10, 38, 0.45);
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 960px) {
+	.lidia-fp-hero-griglia {
+		grid-template-columns: 1fr;
+	}
+
+	.lidia-fp-fascicolo {
+		max-width: 300px;
+	}
+
+	.lidia-fp-passi-griglia,
+	.lidia-fp-carte,
+	.lidia-fp-garanzie-griglia {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.lidia-fp.lidia-sezione {
+		padding-block: 64px;
+	}
+
+	.lidia-fp-hero {
+		min-height: 0;
+	}
+
+	.lidia-fp-hero.lidia-sezione {
+		padding-block: 72px 64px;
+	}
+
+	.lidia-fp-fascicolo {
+		display: none;
+	}
+
+	.lidia-fp-passi-griglia,
+	.lidia-fp-carte,
+	.lidia-fp-garanzie-griglia {
+		grid-template-columns: 1fr;
+	}
+
+	.lidia-fp-cta h2 {
+		font-size: var(--wp--preset--font-size--sezione);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lidia-fp-atto,
+	.lidia-fp-passo,
+	.lidia-fp-carta {
+		transition: none;
+	}
+}
