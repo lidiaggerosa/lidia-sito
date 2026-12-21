@@ -7,7 +7,7 @@ uso: lancio del Modulo Penale di Lidia; richiesta demo
 modulo: lidia/modulo, intento commerciale (solito flusso Delera; tag da `origine` contiene `fascicolo-penale`)
 css: theme/lidia/assets/css/sezioni/fascicolo-penale.css · js: assets/js/fascicolo-penale.js (schede delle fasi)
 foto: theme/lidia/assets/images/fascicolo-penale/ (hero, hero-mobile, momento, garanzie, cta)
-approvato: 2026-12-21 (v3)
+approvato: 2026-12-21 (v4)
 ---
 
 # Lavora sul fascicolo penale come non hai mai fatto.
@@ -18,17 +18,17 @@ Lidia lo mette in ordine, lo indicizza e lo rende interrogabile. Ogni risposta c
 
 *(Foto a tutto fondo: avvocato con i documenti.)*
 
-## Il momento (foto dei faldoni, velo indaco)
+## Il momento (frase in grande su fondo chiaro, «fascicolo» e «sentenza» evidenziati)
 
 Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano. In tutti e due i casi hai centinaia di atti in un ordine poco affidabile e una scadenza che non aspetta.
 
-## Ordina, indicizza, interroga.
+## Lidia ordina, indicizza e rende interrogabile il fascicolo.
 
 - **01 Ordina** — Classifica gli atti, legge le scansioni, trascrive gli audio distinguendo le voci. Ogni atto viene separato, rinominato e riassunto.
 - **02 Indicizza** — Persone, enti, utenze, targhe e soprannomi in un’anagrafica unica. Date del fatto, dell’atto e del deposito sempre distinte.
-- **03 Interroga** — Fai domande su tutto il fascicolo o su pochi atti. Ogni risposta rimanda ad atto, pagina e frase.
+- **03 Rende interrogabile** — Fai domande su tutto il fascicolo o su pochi atti. Ogni risposta rimanda ad atto, pagina e frase.
 
-## Le funzioni, fase per fase (a schede)
+## Le funzioni, fase per fase (a schede, su foto del team con i documenti)
 
 ### Misure cautelari
 - **Triage cautelare** — Il materiale per riesame, appello, interrogatorio o revoca, pronto subito dopo l’indicizzazione.
