@@ -5,7 +5,7 @@ tipo: landing
 robots: noindex, nofollow
 uso: link nella DEM di auguri di dicembre a tutti i clienti attuali di Lidia (con UTM)
 online: 2026-12-16
-stato: 15/12/2026 stessa landing di /lp/anteprima-studi/ (registro «voi»), copy approvato in chat. Solo anteprima, niente prova. Sostituisce la versione del 14/12 (waiting list, registro «tu», schermata Ricerca legale)
+stato: 21/12/2026 tolte la schermata «Da qui alla nuova Lidia» e la riga con il numero di Emanuela; nuovo testo accanto al form. 15/12/2026 stessa landing di /lp/anteprima-studi/ (registro «voi»), copy approvato in chat. Solo anteprima, niente prova. Sostituisce la versione del 14/12 (waiting list, registro «tu», schermata Ricerca legale)
 ---
 
 Su ogni schermata tranne l'ultima: link fisso «Accedi all’anteprima →» accanto al marchio (in copertina in alto a sinistra) → #prova (15/12/2026). Nessuna CTA verso la prova.
@@ -63,15 +63,9 @@ Solo titolo e descrizione, senza contenuti visivi:
 - Flussi — La pratica avanza nei passaggi dello studio: approvazioni interne, richieste al cliente, scadenze.
 Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non va nominato in pagina.
 
-## Da qui alla nuova Lidia (foto: portatile, contatto-1280)
-1. Adesso — Lasciateci i dati — Vi riserviamo un posto all’anteprima.
-2. All’anteprima — Vedete tutto — Vi mostriamo i nuovi Moduli e la nuova Lidia.
-3. Al passaggio — Siete pronti — Siete già operativi con la nuova Lidia.
-
 ## Andiamo avanti insieme. (foto: corridoio vetrato, percorso-1920; ancora #prova)
 Testo a sinistra, modulo a destra.
-Lasciateci i vostri dati per accedere all’anteprima dei nuovi Moduli e della nuova Lidia.
-Preferite parlarne subito? +39 334 669 3395 · Emanuela Semino
+Avete un’urgenza sull’analisi di un fascicolo? Scriveteci per provare subito i nuovi Moduli di Lidia.
 Modulo `lidia/modulo` tipo prova, intento `anteprima-clienti`: Nome, Cognome, Studio, Email, consenso privacy. Bottone: Accedi all’anteprima
 Conferma: Grazie. Vi mandiamo via email l’invito all’anteprima.
 Delera: webhook «Nuova Lidia» (LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA), form_origine «Anteprima clienti — Waiting list».
