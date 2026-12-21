@@ -8,6 +8,11 @@ Tipo: `page`, `landing`, `webinar`, `tema`, `yoast`. File: blocchi in `pagine/`.
 
 | Data | Tipo | Voce | File | Nota |
 |---|---|---|---|---|
+| 21/12/2026 | tema | `assets/images/fascicolo-penale/cta.webp` | - | solo produzione |
+| 21/12/2026 | tema | `assets/images/fascicolo-penale/garanzie.webp` | - | solo produzione |
+| 21/12/2026 | tema | `assets/images/fascicolo-penale/hero.webp` | - | solo produzione |
+| 21/12/2026 | tema | `inc/enqueue.php` | - | solo produzione |
+| 21/12/2026 | tema | `assets/css/sezioni/fascicolo-penale.css` | - | solo produzione |
 | 21/12/2026 | landing | `fascicolo-penale` | `lp-fascicolo-penale.html` | solo produzione |
 | 15/12/2026 | tema | `assets/images/loghi-ai/copilot.png` | - | solo produzione |
 | 15/12/2026 | tema | `inc/delera.php` | - | solo produzione |

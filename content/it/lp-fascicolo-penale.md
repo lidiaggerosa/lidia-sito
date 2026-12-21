@@ -1,64 +1,73 @@
 ---
-title: "Riprendi in mano il fascicolo. Ogni riga con la sua fonte."
+title: "Dal faldone a un fascicolo ordinato, indicizzato e pronto da interrogare."
 slug: lp/fascicolo-penale
 tipo: landing
 robots: noindex, nofollow
-uso: lancio del Modulo Penale di Lidia (dopo la sentenza, appello e grado successivo); richiesta demo
+uso: lancio del Modulo Penale di Lidia; richiesta demo
 modulo: lidia/modulo, intento commerciale (solito flusso Delera; tag da `origine` contiene `fascicolo-penale`)
-approvato: 2026-12-21
+css: theme/lidia/assets/css/sezioni/fascicolo-penale.css (classi `lidia-fp-*`)
+foto: segnaposto in theme/lidia/assets/images/fascicolo-penale/ (hero, garanzie, cta .webp)
+approvato: 2026-12-21 (v2)
 ---
 
-*Occhiello:* Modulo Penale di Lidia
+# Dal faldone a un fascicolo ordinato, indicizzato e pronto da interrogare.
 
-# Riprendi in mano il fascicolo. Ogni riga con la sua fonte.
-
-La sentenza è arrivata e il termine per l'appello corre. Lidia rimette in ordine anni di atti e ti prepara il materiale per il grado successivo.
+Da centinaia di PDF in disordine a un fascicolo che puoi interrogare, con ogni risposta legata ad atto, pagina e frase.
 
 **CTA:** Prenota una demo di 30 minuti → `#prova`
 
-## Dopo la sentenza si riparte da migliaia di pagine.
+*(Hero su foto con velo notte; a destra il fascicolo disegnato, solo decorativo.)*
 
-Atti di indagine, verbali, intercettazioni, dichiarazioni: anni di procedimento da ricostruire per scrivere i motivi, con un termine che non aspetta.
+## Il momento (fascia blu)
 
-## Riprendere in mano il fascicolo
+Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano. In tutti e due i casi hai centinaia di atti in un ordine poco affidabile e una scadenza che non aspetta.
 
-- **Fascicolo indicizzato** — Da centinaia di PDF in disordine a un fascicolo ordinato: ogni atto separato, identificato, rinominato e riassunto.
-- **Soggetti e utenze** — Un elenco unico di persone, enti, utenze, targhe e soprannomi, ciascuno con il suo grado di certezza.
-- **Timeline** — Data del fatto, data dell'atto e data del deposito restano sempre distinte.
-- **Fonti dichiarative** — Tutte le dichiarazioni, con l'evoluzione del racconto di ogni dichiarante.
+## Ordina, indicizza, interroga.
 
-## Preparare l'appello
+- **01 Ordina** — Classifica gli atti, legge le scansioni, trascrive gli audio distinguendo le voci. Ogni atto viene separato, rinominato e riassunto.
+- **02 Indicizza** — Persone, enti, utenze, targhe e soprannomi in un’anagrafica unica. Date del fatto, dell’atto e del deposito sempre distinte.
+- **03 Interroga** — Fai domande su tutto il fascicolo o su pochi atti. Ogni risposta rimanda ad atto, pagina e frase.
 
-- **Contraddizioni** — Dove gli atti si contraddicono tra loro o con la tesi dell'accusa.
-- **Matrice imputazioni × elementi** — Per ogni parte di ogni capo: cosa c'è a carico, cosa a discarico, cosa manca.
-- **Atti richiamati e assenti** — Gli atti citati o richiesti per legge che nel fascicolo non ci sono.
-- **Termini, prescrizione e procedibilità** — Capo per capo, con le norme nel testo vigente all'epoca.
-- **Prove tecniche** — Intercettazioni, brogliacci confrontati con l'audio, chat ed estrazioni forensi, flussi di denaro, grafo delle relazioni.
+## Le funzioni, fase per fase
 
-## Il grado successivo
+### Misure cautelari
+- **Triage cautelare** — Il materiale per riesame, appello, interrogatorio o revoca, pronto subito dopo l’indicizzazione.
 
-- **Iter di intercettazioni e acquisizioni** — Decreti, proroghe e convalide, con i punti in cui la catena è incompleta.
+### Udienza e dibattimento
+- **Matrice imputazioni × elementi** — Cosa c’è a carico e a discarico per ogni parte di ogni capo, e cosa manca.
+- **Timeline** — Tiene distinte la data del fatto, quella dell’atto e quella del deposito.
+- **Fonti dichiarative** — Tutte le dichiarazioni, con l’evoluzione del racconto di ogni dichiarante.
+- **Contraddizioni** — I punti in cui gli atti si contraddicono tra loro o con la tesi dell’accusa.
+
+### Prove e intercettazioni
+- **Iter delle intercettazioni e delle acquisizioni** — La catena di decreti, proroghe e convalide, con i punti in cui è incompleta.
+- **Intercettazioni** — Dove si parla dell’assistito e cosa si dice.
+- **Brogliaccio e audio** — Controlla che la sintesi della PG corrisponda a ciò che è stato detto davvero.
+- **Messaggistica e dispositivi** — Chat, SMS, email ed estrazioni forensi, e come sono state acquisite.
+- **Flussi di denaro** — Chi ha pagato chi, quanto, quando e come.
+- **Grafo delle relazioni** — Chi è collegato a chi e su quale fonte si regge ogni collegamento.
+
+### Appello e grado successivo
+- **Termini, prescrizione e procedibilità** — Dati capo per capo, con le norme nel testo vigente all’epoca.
+- **Atti richiamati e assenti** — Gli atti citati o richiesti per legge che non sono nel fascicolo.
 - **Ipotesi difensive** — Questioni giuridiche con norma, elementi a favore e contro, obiezioni e termini.
-- **Spunti per le indagini difensive** — Ogni lacuna, con la verifica che potrebbe chiarirla.
+- **Spunti per le indagini difensive** — Le lacune, ciascuna con la verifica che potrebbe chiarirla.
 
-## Che tu difenda o assista la parte civile.
+**CTA:** Prenota una demo → `#prova`
 
-La scheda di sintesi si adatta: la posizione dell'assistito per la difesa, il danno e la responsabilità per la persona offesa e la parte civile.
+## Perché puoi fidarti (su foto)
 
-## Perché puoi fidarti
-
-- Ogni affermazione cita la fonte: atto, pagina e frase esatta, ritrovabile in un clic.
-- Le citazioni non cambiano mai.
-- Ciò che l'atto attesta resta separato da ciò che l'accusa interpreta.
-- Gli elementi a carico e quelli a discarico sono estratti con la stessa cura.
+- Fonte su ogni affermazione: atto, pagina e frase.
+- Citazioni che non cambiano mai.
+- Fatti separati dalle interpretazioni dell’accusa.
 - Nessuna giurisprudenza citata a memoria.
-- Ogni output passa da un secondo verificatore indipendente.
-- Le conversazioni con i difensori vengono segnalate, non analizzate.
+- Verificatore indipendente su ogni output.
+- Conversazioni con i difensori segnalate, non analizzate.
 
-**Lidia organizza. Valutazioni e strategia restano tue.**
+**Lidia organizza, l’avvocato decide.**
 
-## Vedilo al lavoro su un fascicolo vero.
+## Vuoi vederlo all’opera su un caso reale? (su foto, con modulo)
 
-30 minuti di demo, sul tuo tipo di procedimento.
+Ti bastano 30 minuti.
 
 *(Modulo `lidia/modulo` tipo prova, intento commerciale, ancora `#prova`.)*
