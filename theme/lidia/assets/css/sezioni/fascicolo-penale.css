@@ -136,7 +136,7 @@
 	color: var(--wp--preset--color--notte);
 }
 
-/* ---------- 2. il momento: frase chiara e leggera, le parole chiave in corsivo pieno ---------- */
+/* ---------- 2. il momento: frase chiara e leggera, le parole chiave in pieno ---------- */
 
 .lidia-fp-momento {
 	background-color: var(--wp--preset--color--superficie);
@@ -159,7 +159,6 @@
 }
 
 .lidia-fp-momento p strong {
-	font-style: italic;
 	font-weight: 600;
 	color: var(--wp--preset--color--inchiostro);
 }

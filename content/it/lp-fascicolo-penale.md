@@ -18,7 +18,7 @@ Lidia lo mette in ordine, lo indicizza e lo rende interrogabile. Ogni risposta c
 
 *(Foto a tutto fondo: avvocato con i documenti.)*
 
-## Il momento (frase grande in grigio chiaro; «fascicolo», «sentenza» e «una scadenza che non aspetta» in corsivo blu notte)
+## Il momento (frase grande in grigio chiaro; «fascicolo», «sentenza» e «una scadenza che non aspetta» in blu notte, grassetto)
 
 Arriva il fascicolo, oppure arriva la sentenza e il fascicolo va ripreso in mano. In tutti e due i casi hai centinaia di atti in un ordine poco affidabile e una scadenza che non aspetta.
 
