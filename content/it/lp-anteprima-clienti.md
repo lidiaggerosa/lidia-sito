@@ -67,7 +67,7 @@ Descrizioni ricavate da trailgun.ai: da verificare con il prodotto. Trailgun non
 Testo a sinistra, modulo a destra.
 Avete un’urgenza sull’analisi di un fascicolo? Scriveteci per provare subito i nuovi Moduli di Lidia.
 Modulo `lidia/modulo` tipo prova, intento `anteprima-clienti`: Nome, Cognome, Studio, Email, consenso privacy. Bottone: Accedi all’anteprima
-Conferma: Grazie. Vi mandiamo via email l’invito all’anteprima.
+Conferma: Grazie. Vi ricontatteremo presto.
 Delera: webhook «Nuova Lidia» (LIDIA_DELERA_WEBHOOK_NUOVA_LIDIA), form_origine «Anteprima clienti — Waiting list».
 In fondo: note legali (testata e piede delle landing nascosti su questa pagina).
 
