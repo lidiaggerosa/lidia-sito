@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 21/12/2026 18:23 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css` | `~/backup-pagine/produzione-20261221-182329` |
 | 21/12/2026 18:21 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css`, `theme/lidia/assets/js/fascicolo-penale.js`, `theme/lidia/assets/images/fascicolo-penale/garanzie.webp`, `theme/lidia/assets/images/fascicolo-penale/cta.webp` | `~/backup-pagine/produzione-20261221-182108` |
 | 21/12/2026 18:17 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css`, `theme/lidia/assets/js/fascicolo-penale.js`, `theme/lidia/assets/images/fascicolo-penale/garanzie.webp`, `theme/lidia/assets/images/fascicolo-penale/cta.webp` | `~/backup-pagine/produzione-20261221-181715` |
 | 21/12/2026 18:13 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css`, `theme/lidia/assets/js/fascicolo-penale.js`, `theme/lidia/assets/images/fascicolo-penale/garanzie.webp` | `~/backup-pagine/produzione-20261221-181340` |
