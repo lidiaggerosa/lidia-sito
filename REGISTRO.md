@@ -4,6 +4,7 @@ Le righe le scrive `strumenti/pubblica.ps1`; i rilasci col connettore WordPress.
 
 | Data | Ambiente | Cosa | Pagine / file | Backup |
 |---|---|---|---|---|
+| 21/12/2026 18:02 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css`, `theme/lidia/assets/js/fascicolo-penale.js`, `theme/lidia/inc/enqueue.php`, `theme/lidia/assets/images/fascicolo-penale/hero.webp`, `theme/lidia/assets/images/fascicolo-penale/hero-mobile.webp`, `theme/lidia/assets/images/fascicolo-penale/momento.webp`, `theme/lidia/assets/images/fascicolo-penale/garanzie.webp`, `theme/lidia/assets/images/fascicolo-penale/cta.webp` | `~/backup-pagine/produzione-20261221-180220` |
 | 21/12/2026 17:35 | produzione | Pubblicazione | `pagine/lp-fascicolo-penale.html`, `theme/lidia/assets/css/sezioni/fascicolo-penale.css`, `theme/lidia/inc/enqueue.php`, `theme/lidia/assets/images/fascicolo-penale/hero.webp`, `theme/lidia/assets/images/fascicolo-penale/garanzie.webp`, `theme/lidia/assets/images/fascicolo-penale/cta.webp` | `~/backup-pagine/produzione-20261221-173511` |
 | 21/12/2026 17:05 | produzione | Pubblicazione | `pagine/lp-anteprima-clienti.html`, `theme/lidia/inc/forms.php` | `~/backup-pagine/produzione-20261221-170508` |
 | 21/12/2026 17:00 | produzione | Pubblicazione | `pagine/lp-anteprima-clienti.html` | `~/backup-pagine/produzione-20261221-170009` |

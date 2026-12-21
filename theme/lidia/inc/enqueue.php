@@ -254,6 +254,18 @@ function lidia_enqueue_sezioni() {
 		);
 	}
 
+	// /lp/fascicolo-penale/ (21/12/2026): le funzioni a schede, una fase alla volta.
+	// Solo lì; ~3 KB, nessuna dipendenza, in fondo alla pagina.
+	if ( false !== strpos( $contenuto, 'lidia-fp-fasi' ) ) {
+		wp_enqueue_script(
+			'lidia-fascicolo-penale',
+			LIDIA_URI . '/assets/js/fascicolo-penale.js',
+			array(),
+			lidia_versione_file( 'assets/js/fascicolo-penale.js' ),
+			true
+		);
+	}
+
 	// L'animazione «Lidia in Claude»: pagina server MCP e box in home (22/10), inglese dal 23/10.
 	// Solo dove c'è; ~8 KB, nessuna dipendenza, in fondo alla pagina. Una sola versione per pagina.
 	if ( false !== strpos( $contenuto, 'lidia-mcp-visivo-en' ) ) {
